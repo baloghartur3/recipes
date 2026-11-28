@@ -2,3 +2,7 @@
 /public/handwritten-sources/*.jpeg filter=lfs diff=lfs merge=lfs -text
 /public/handwritten-sources/*.png filter=lfs diff=lfs merge=lfs -text
 /public/handwritten-sources/*.webp filter=lfs diff=lfs merge=lfs -text
+/public/recipe-covers/*.jpg filter=lfs diff=lfs merge=lfs -text
+/public/recipe-covers/*.jpeg filter=lfs diff=lfs merge=lfs -text
+/public/recipe-covers/*.png filter=lfs diff=lfs merge=lfs -text
+/public/recipe-covers/*.webp filter=lfs diff=lfs merge=lfs -text
