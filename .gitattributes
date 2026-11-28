@@ -1,0 +1,4 @@
+/public/handwritten-sources/*.jpg filter=lfs diff=lfs merge=lfs -text
+/public/handwritten-sources/*.jpeg filter=lfs diff=lfs merge=lfs -text
+/public/handwritten-sources/*.png filter=lfs diff=lfs merge=lfs -text
+/public/handwritten-sources/*.webp filter=lfs diff=lfs merge=lfs -text
