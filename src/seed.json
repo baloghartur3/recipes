@@ -1,0 +1,554 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "csaszarmorzsa",
+    "name": "Császármorzsa",
+    "slug": "csaszarmorzsa",
+    "description": "Kézzel írt családi recept alapján.",
+    "category": "Desszertek",
+    "tags": [
+      "kézirat"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "adag",
+    "bakingStages": [],
+    "groups": [
+      {
+        "id": "a50e0de6-3ca7-4edb-9a83-94e996e644e2",
+        "name": "Alapváltozat",
+        "ingredients": [
+          {
+            "id": "50512080-ac25-4687-802d-ced9aadfc5ae",
+            "name": "tojás",
+            "quantity": 2,
+            "unit": "db",
+            "uncertain": false,
+            "note": ""
+          },
+          {
+            "id": "6f6a38d2-c210-4a0c-8c65-0e24dd9dddd1",
+            "name": "liszt",
+            "quantity": 100,
+            "unit": "g",
+            "uncertain": true,
+            "note": "A szám átírt, ellenőrzendő."
+          },
+          {
+            "id": "81d9a9cd-8f54-4b95-a804-c971636fee0c",
+            "name": "tej",
+            "quantity": 150,
+            "unit": "ml",
+            "uncertain": true,
+            "note": "A mértékegység és mennyiség ellenőrzendő."
+          },
+          {
+            "id": "ad516354-e95f-45af-91ab-21e0d3d6c085",
+            "name": "porcukor",
+            "quantity": 2,
+            "unit": "ek",
+            "uncertain": false,
+            "note": ""
+          },
+          {
+            "id": "c35a27e8-ca1f-4e9b-8a66-e79be336f14c",
+            "name": "vaníliás cukor",
+            "quantity": 1,
+            "unit": "csomag",
+            "uncertain": false,
+            "note": ""
+          },
+          {
+            "id": "878efd85-af53-4e3d-a9aa-538aef2f8b2c",
+            "name": "vaj",
+            "quantity": 20,
+            "unit": "g",
+            "uncertain": false,
+            "note": ""
+          },
+          {
+            "id": "55228da1-d5e3-45d1-8d32-8c1d073ecb3f",
+            "name": "barnacukor",
+            "quantity": 1,
+            "unit": "ek",
+            "uncertain": false,
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "steps": [
+      "A tojásokat szétválasztjuk. A fehérjét sóval habbá verjük, hozzá 1 evőkanál cukor.",
+      "A sárgájához 1 evőkanál cukor és vaníliás cukor kerül.",
+      "A lisztet és a tej felét belekeverjük, majd a többi tejet is, végül beleforgatjuk a fehérjét."
+    ],
+    "notes": "",
+    "transcriptionNotes": "A lapon egy áthúzott és egy másik változat is szerepel: 3 tojás, 150 g liszt, 225 g tej, 3 ek porcukor, 1 cs vaníliás cukor, 30 g vaj, 1 ek barnacukor. Az áthúzott változat: 200 g liszt, 3 tojás, 200 ml tej, 30 g cukor, 0,5 tk sütőpor. A fő változat liszt- és tejmennyisége ellenőrzendő.",
+    "verified": false,
+    "createdAt": "2026-11-28T00:00:00.000Z",
+    "updatedAt": "2026-11-28T00:00:00.000Z"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "turogomboc",
+    "name": "Túrógombóc",
+    "slug": "turogomboc",
+    "description": "Kézzel írt családi recept alapján.",
+    "category": "Desszertek",
+    "tags": [
+      "kézirat"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "adag",
+    "bakingStages": [],
+    "groups": [
+      {
+        "id": "9b16b4f7-af09-453c-a0c0-80980d3bf687",
+        "name": "Hozzávalók",
+        "ingredients": [
+          {
+            "id": "dac08b2c-2508-4f86-b5a0-5d0a9c2ef6b7",
+            "name": "túró",
+            "quantity": 50,
+            "unit": "dkg",
+            "uncertain": false,
+            "note": ""
+          },
+          {
+            "id": "3af3b308-4b2d-4332-99ff-1dca70159ebc",
+            "name": "tej",
+            "quantity": 8,
+            "unit": "dl",
+            "uncertain": false,
+            "note": ""
+          },
+          {
+            "id": "8273f32b-360c-485c-bce9-9413afb82400",
+            "name": "gríz",
+            "quantity": 12,
+            "unit": "dkg",
+            "uncertain": false,
+            "note": ""
+          },
+          {
+            "id": "43ea9a79-8ed6-4be3-a064-52edccc04543",
+            "name": "cukor",
+            "quantity": 6,
+            "unit": "dkg",
+            "uncertain": true,
+            "note": "A mennyiség javítottnak tűnik."
+          },
+          {
+            "id": "cb6887ba-20bd-41e4-9eda-3e4fc6da4c70",
+            "name": "vaníliás cukor",
+            "quantity": 1,
+            "unit": "csomag",
+            "uncertain": false,
+            "note": ""
+          },
+          {
+            "id": "43e9516f-10b1-4f75-a061-8732df3ff4a8",
+            "name": "citromhéj",
+            "quantity": 1,
+            "unit": "db",
+            "uncertain": false,
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "steps": [
+      "Tejbegríz, majd ha kihűlt, túró."
+    ],
+    "notes": "",
+    "transcriptionNotes": "A kéziraton fél adag is szerepel: 250 g túró, 4 dl tej, 60 g gríz, 30 g cukor, 1 csomag vaníliás cukor és citromhéj. A teljes adag cukormennyisége javítottnak tűnik. A további elkészítés nincs leírva.",
+    "verified": false,
+    "createdAt": "2026-11-28T00:00:00.000Z",
+    "updatedAt": "2026-11-28T00:00:00.000Z"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "makos-cucc",
+    "name": "Mákos cucc",
+    "slug": "makos-cucc",
+    "description": "Kézzel írt családi recept alapján.",
+    "category": "Desszertek",
+    "tags": [
+      "kézirat"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "adag",
+    "bakingStages": [
+      {
+        "temperature": 175,
+        "minutes": 30,
+        "note": "Alul-felül; forgat, további 20–25 perc – ellenőrzendő."
+      }
+    ],
+    "groups": [
+      {
+        "id": "fa848e69-5561-46d9-9e96-8424d89b6229",
+        "name": "Tészta",
+        "ingredients": [
+          {
+            "id": "8a426442-5116-417d-a11f-78a70dbc680c",
+            "name": "mák",
+            "quantity": 50,
+            "unit": "g",
+            "uncertain": false,
+            "note": ""
+          },
+          {
+            "id": "c83b604c-4fa4-4006-b315-49bb7fcbbdb4",
+            "name": "cukor",
+            "quantity": 180,
+            "unit": "g",
+            "uncertain": false,
+            "note": ""
+          },
+          {
+            "id": "8e6226c7-bb3a-4aab-bc92-92bcaab63443",
+            "name": "citromhéj",
+            "quantity": null,
+            "unit": "",
+            "uncertain": false,
+            "note": ""
+          },
+          {
+            "id": "adedfb85-3164-4e7e-ac3a-1ebb8ffe0d5c",
+            "name": "só",
+            "quantity": 0.5,
+            "unit": "tk",
+            "uncertain": false,
+            "note": ""
+          },
+          {
+            "id": "5c4c5469-b4ab-4f74-86f7-0cdbaf4122d0",
+            "name": "tojás",
+            "quantity": 3,
+            "unit": "db",
+            "uncertain": false,
+            "note": ""
+          },
+          {
+            "id": "a8a55a28-bc6d-4098-a9cf-820ad9ddfbaf",
+            "name": "joghurt",
+            "quantity": 150,
+            "unit": "g",
+            "uncertain": false,
+            "note": ""
+          },
+          {
+            "id": "57be23ce-52f9-42f7-b3e9-6aa4e928875a",
+            "name": "olaj",
+            "quantity": 130,
+            "unit": "g",
+            "uncertain": false,
+            "note": "olíva és sima"
+          },
+          {
+            "id": "b3386929-8004-471c-848a-7431ff62e31c",
+            "name": "liszt",
+            "quantity": 250,
+            "unit": "g",
+            "uncertain": false,
+            "note": ""
+          },
+          {
+            "id": "fdc46120-b240-4e40-8128-c209be4fd22a",
+            "name": "sütőpor",
+            "quantity": 1,
+            "unit": "tk",
+            "uncertain": false,
+            "note": ""
+          },
+          {
+            "id": "839a5b93-ff11-4278-a91d-b0de7d908bfd",
+            "name": "szódabikarbóna",
+            "quantity": 0.5,
+            "unit": "tk",
+            "uncertain": false,
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "steps": [
+      "Cukor, citromhéj és só összekeverése.",
+      "Hozzáadjuk a tojást, mixerrel keverjük; majd a joghurtot, végül az olajat is.",
+      "A lisztet, sütőport és szódabikarbónát spatulával belekeverjük.",
+      "A fele marad, a másik felét a mákkal keverjük, és összeöntögetjük."
+    ],
+    "notes": "",
+    "transcriptionNotes": "A sütési megjegyzés: 175 fok, alul-felül 30 perc, forgat 20–25 perc; pontos értelmezése ellenőrzendő.",
+    "verified": false,
+    "createdAt": "2026-11-28T00:00:00.000Z",
+    "updatedAt": "2026-11-28T00:00:00.000Z"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "frangipane-tart",
+    "name": "Frangipane tart",
+    "slug": "frangipane-tart",
+    "description": "Kézzel írt családi recept alapján.",
+    "category": "Torták",
+    "tags": [
+      "kézirat"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "adag",
+    "bakingStages": [
+      {
+        "temperature": 180,
+        "minutes": 10
+      },
+      {
+        "temperature": 180,
+        "minutes": 30
+      }
+    ],
+    "groups": [
+      {
+        "id": "5cde4701-24fd-4cde-b5a2-2fe45d3853b3",
+        "name": "Pitetészta",
+        "ingredients": [
+          {
+            "id": "12d8f398-9b1d-4c07-8475-6f9e45c71876",
+            "name": "liszt",
+            "quantity": 150,
+            "unit": "g",
+            "uncertain": false,
+            "note": ""
+          },
+          {
+            "id": "751c4681-ab5b-4829-bc8c-794c32e7c005",
+            "name": "keményítő",
+            "quantity": 1,
+            "unit": "ek",
+            "uncertain": true,
+            "note": "Elhagyható; a rövidítés ellenőrzendő."
+          },
+          {
+            "id": "28706b1f-1717-4cc0-8d1e-bfc3ee28eb22",
+            "name": "vaj",
+            "quantity": 100,
+            "unit": "g",
+            "uncertain": false,
+            "note": ""
+          },
+          {
+            "id": "c6a06284-9589-4fa1-9fd0-a24eb8171aad",
+            "name": "porcukor",
+            "quantity": 30,
+            "unit": "g",
+            "uncertain": false,
+            "note": ""
+          },
+          {
+            "id": "4ed899c8-de89-415b-a5f8-762371766082",
+            "name": "víz",
+            "quantity": 10,
+            "unit": "g",
+            "uncertain": false,
+            "note": ""
+          }
+        ]
+      },
+      {
+        "id": "2c4bea40-987a-49ea-bede-640f07aa3c27",
+        "name": "Töltelék",
+        "ingredients": [
+          {
+            "id": "808d9a13-9b54-47e2-b290-0f356c8f5a8c",
+            "name": "vaj",
+            "quantity": 110,
+            "unit": "g",
+            "uncertain": false,
+            "note": ""
+          },
+          {
+            "id": "3ea62494-98e7-4a79-b6e2-0e5f2cdc736b",
+            "name": "cukor",
+            "quantity": 100,
+            "unit": "g",
+            "uncertain": false,
+            "note": ""
+          },
+          {
+            "id": "f1d56ab1-b3ca-46e6-85ea-0471db2f274b",
+            "name": "tojás",
+            "quantity": 2,
+            "unit": "db",
+            "uncertain": false,
+            "note": ""
+          },
+          {
+            "id": "352d2861-a485-4942-a062-887b29dab808",
+            "name": "mandula",
+            "quantity": 120,
+            "unit": "g",
+            "uncertain": false,
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "steps": [
+      "A tésztát piteformába tesszük; 180 fokon 10 perc.",
+      "A vajat és a cukrot habosítjuk, tojást és mandulát adunk hozzá.",
+      "180 fokon 30 perc."
+    ],
+    "notes": "",
+    "transcriptionNotes": "A lapon két további alternatív mandulakrém-mennyiség is szerepel: 135 g mandulaliszt, 120 g cukor, 3 tojás, 125 g vaj; illetve 113 g vaj, 168 g mandulaliszt, 150 g cukor, 3 tojás, vaníliakivonat és só. A keményítő mennyisége és a rövid jegyzetek ellenőrzendők.",
+    "verified": false,
+    "createdAt": "2026-11-28T00:00:00.000Z",
+    "updatedAt": "2026-11-28T00:00:00.000Z"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "aranygaluska-muffin",
+    "name": "Aranygaluska muffin formában",
+    "slug": "aranygaluska-muffin",
+    "description": "Kézzel írt családi recept alapján.",
+    "category": "Péksütemények",
+    "tags": [
+      "kézirat"
+    ],
+    "sourceImages": [],
+    "servings": 12,
+    "yieldUnit": "adag",
+    "bakingStages": [
+      {
+        "temperature": 180,
+        "minutes": 15,
+        "note": "15–20 perc, alul-felül"
+      }
+    ],
+    "groups": [
+      {
+        "id": "8575d0cf-8502-452d-9b3f-08486838e276",
+        "name": "Tészta",
+        "ingredients": [
+          {
+            "id": "d153ce08-f0b2-4f10-8f7e-425febd534f8",
+            "name": "liszt",
+            "quantity": 300,
+            "unit": "g",
+            "uncertain": false,
+            "note": ""
+          },
+          {
+            "id": "c1c010d2-e9e7-4b24-ae97-cf412d61b33c",
+            "name": "szárított élesztő",
+            "quantity": 4,
+            "unit": "g",
+            "uncertain": true,
+            "note": "A rövidítés ellenőrzendő."
+          },
+          {
+            "id": "643af827-b1b1-4eb2-b14e-662d303c6e02",
+            "name": "só",
+            "quantity": 1,
+            "unit": "csipet",
+            "uncertain": false,
+            "note": ""
+          },
+          {
+            "id": "d3d7a62a-05df-4caa-9b17-9d7ec74c8f4a",
+            "name": "kristálycukor",
+            "quantity": 45,
+            "unit": "g",
+            "uncertain": false,
+            "note": ""
+          },
+          {
+            "id": "8167a051-4cd4-4f9c-ba79-2743ba269c38",
+            "name": "vaníliás cukor",
+            "quantity": 1,
+            "unit": "csomag",
+            "uncertain": false,
+            "note": ""
+          },
+          {
+            "id": "0120818b-f431-4e12-b4a3-a84f4c657a62",
+            "name": "tej",
+            "quantity": 150,
+            "unit": "ml",
+            "uncertain": false,
+            "note": ""
+          },
+          {
+            "id": "e33fb639-1744-42cb-8a92-bbdeca2ef64b",
+            "name": "tojás",
+            "quantity": 1,
+            "unit": "db",
+            "uncertain": false,
+            "note": ""
+          },
+          {
+            "id": "f9293fca-193e-4090-93c5-b06843232795",
+            "name": "vaj",
+            "quantity": 25,
+            "unit": "g",
+            "uncertain": false,
+            "note": ""
+          }
+        ]
+      },
+      {
+        "id": "5a1ed646-4519-4501-ae57-e6a8aad46f07",
+        "name": "Töltelék",
+        "ingredients": [
+          {
+            "id": "90f3309e-e07d-4ab3-824a-1f6db2baeb85",
+            "name": "olvasztott vaj",
+            "quantity": 40,
+            "unit": "g",
+            "uncertain": false,
+            "note": ""
+          },
+          {
+            "id": "fd9a30d4-c0df-465b-9128-6830947c6c48",
+            "name": "kristálycukor",
+            "quantity": 60,
+            "unit": "g",
+            "uncertain": false,
+            "note": ""
+          },
+          {
+            "id": "de315e3f-6db2-4e9c-915a-f00116d11c27",
+            "name": "vaníliás cukor",
+            "quantity": 1,
+            "unit": "csomag",
+            "uncertain": false,
+            "note": ""
+          },
+          {
+            "id": "a51ebaf6-e070-48c9-87b5-81a0e264594c",
+            "name": "dió",
+            "quantity": 110,
+            "unit": "g",
+            "uncertain": false,
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "steps": [
+      "A száraz hozzávalókat összekeverjük.",
+      "A langyos tejet és a tojás háromnegyedét hozzáadjuk, majd az olvasztott vajat.",
+      "Dagasztjuk, egy órát pihentetjük.",
+      "Hat gombócot formázunk, 20 percig pihentetjük.",
+      "Kilapítjuk, megtöltjük, feltekerjük, hosszában kettévágjuk, a formába csavarjuk; tojással megkenjük, 30 percig pihentetjük.",
+      "180 fokon, alul-felül, 15–20 percig sütjük."
+    ],
+    "notes": "",
+    "transcriptionNotes": "12 darabhoz. A 6. lépés egyes szavai és az élesztő rövidítése ellenőrzendők.",
+    "verified": false,
+    "createdAt": "2026-11-28T00:00:00.000Z",
+    "updatedAt": "2026-11-28T00:00:00.000Z"
+  }
+]
