@@ -550,5 +550,686 @@
     "verified": false,
     "createdAt": "2026-11-28T00:00:00.000Z",
     "updatedAt": "2026-11-28T00:00:00.000Z"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "choux-craquelin",
+    "slug": "choux-craquelin",
+    "name": "Choux craquelin",
+    "description": "Kézzel írt recept alapján; az átírás ellenőrzendő.",
+    "category": "Desszertek",
+    "tags": [
+      "kézirat"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "adag",
+    "bakingStages": [
+      {
+        "temperature": 175,
+        "minutes": 24,
+        "note": "24–28 perc"
+      }
+    ],
+    "groups": [
+      {
+        "id": "205ebcf1-1f80-476f-85ce-a7cd847e64d5",
+        "name": "Tészta",
+        "ingredients": [
+          {
+            "id": "ec819970-4e43-4a28-b27c-cfc9dff4e461",
+            "name": "víz",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "id": "84147403-9c98-4c45-8f19-0ab31433aa61",
+            "name": "olaj",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "id": "83370786-9007-42e5-826a-476507bfaef2",
+            "name": "só",
+            "quantity": 1,
+            "unit": "csipet"
+          },
+          {
+            "id": "448b2412-69dd-4c61-b73b-3e43fb5bf0a9",
+            "name": "cukor",
+            "quantity": 1,
+            "unit": "csipet"
+          },
+          {
+            "id": "98d09cf8-6f1e-439b-a4a5-2233dcbacc07",
+            "name": "liszt",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "id": "e508bc26-afa6-44ee-9837-312d87dec7d1",
+            "name": "tojás",
+            "quantity": 3,
+            "unit": "db"
+          }
+        ]
+      },
+      {
+        "id": "3e3feaee-06a1-4398-ab3f-52b5aeeec131",
+        "name": "Craquelin",
+        "ingredients": [
+          {
+            "id": "b187401f-bfd4-4718-b447-5dd05d51f91a",
+            "name": "liszt",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "id": "7292908a-87aa-492f-b2f6-c9cc6ab73d64",
+            "name": "barnacukor",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "id": "003ffc5c-5c3a-4ee8-96c0-d18d0b19e435",
+            "name": "vaj",
+            "quantity": 80,
+            "unit": "g"
+          }
+        ]
+      },
+      {
+        "id": "851ee9ae-1237-4bf4-bcb4-2535412d176a",
+        "name": "Krém",
+        "ingredients": [
+          {
+            "id": "d7f63753-173b-4dd4-9d04-31405f341a86",
+            "name": "tej",
+            "quantity": 450,
+            "unit": "",
+            "uncertain": true,
+            "note": "A 450 után nem látható egyértelmű mértékegység."
+          },
+          {
+            "id": "afda8a08-a97b-40ff-8581-e0462bef58c4",
+            "name": "kristálycukor",
+            "quantity": 75,
+            "unit": "g",
+            "uncertain": true,
+            "note": "A mennyiség és a rövidítés ellenőrzendő."
+          },
+          {
+            "id": "fe6ad341-ce0b-47fc-ae7f-1f20221bdff4",
+            "name": "só",
+            "quantity": null,
+            "unit": "",
+            "uncertain": true,
+            "note": "A mennyiség nincs megadva."
+          },
+          {
+            "id": "05bc60fa-d4f8-4405-b019-c240e9f8667d",
+            "name": "tojássárgája",
+            "quantity": 60,
+            "unit": "g"
+          },
+          {
+            "id": "a8430bff-c3bc-4a68-983d-f69501520029",
+            "name": "vaníliás cukor",
+            "quantity": 30,
+            "unit": "g",
+            "uncertain": true,
+            "note": "A kézírás és az összetevő neve ellenőrzendő."
+          },
+          {
+            "id": "4e943864-94b9-4c14-859c-1caa73d10932",
+            "name": "puding",
+            "quantity": 60,
+            "unit": "g",
+            "uncertain": true,
+            "note": "A felirat olvasata ellenőrzendő."
+          },
+          {
+            "id": "d68f8bc3-3e05-4746-a0f1-8295e839a1c2",
+            "name": "vaj",
+            "quantity": 80,
+            "unit": "g",
+            "uncertain": true,
+            "note": "A sor mellett áthúzás látható."
+          },
+          {
+            "id": "75de9c68-f31c-4ac9-9426-5be2a5aedbcf",
+            "name": "tejszínhab",
+            "quantity": null,
+            "unit": "g",
+            "uncertain": true,
+            "note": "A lapon +50–100 g szerepel; tartományként ellenőrzendő."
+          }
+        ]
+      }
+    ],
+    "steps": [
+      "A vizet, olajat, csipet sót és csipet cukrot forraljuk.",
+      "A lisztet hozzáadjuk; 10 másodperc resztelés.",
+      "Pár perc hűtés után a tojásokat egyesével, robotgéppel belekeverjük.",
+      "Habzsákból kb. 2,5 cm-es köröket nyomunk.",
+      "A craquelin hozzávalóit összegyúrjuk; 3–4 mm vastagra nyújtjuk, fagyasztjuk, majd 3 cm-es köröket készítünk.",
+      "175 °C-on 24–28 percig sütjük.",
+      "A krémnél a tej, cukor és só mellett „forral”; a következő csoport mellett „beleönt”, a vaj mellett „belekever” olvasható. A pontos sorrendet ellenőrizni kell."
+    ],
+    "notes": "",
+    "transcriptionNotes": "A krém kézírása több helyen bizonytalan. A 100 g tej sora és a 80 g vaj mellett áthúzásnak tűnő vonalak vannak; nem egyértelmű, hogy törlések-e. A 100 g tej ezért külön ellenőrizendő, mielőtt a számításhoz felhasználod. A +50–100 g tejszínhab tartomány; a pontos mennyiség nincs kiválasztva. A hozam nem szerepel a lapon: 1 adag a teljes recept helyőrzője.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:41:42.501400+00:00",
+    "updatedAt": "2026-11-28T08:41:42.501400+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "turos-tarte",
+    "slug": "turos-tarte",
+    "name": "Túrós tarte",
+    "description": "Kézzel írt recept alapján; az átírás ellenőrzendő.",
+    "category": "Torták",
+    "tags": [
+      "kézirat"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "adag",
+    "bakingStages": [
+      {
+        "temperature": 160,
+        "minutes": 20,
+        "note": "A kézirat nem részletezi, melyik rétegre vonatkozik."
+      }
+    ],
+    "groups": [
+      {
+        "id": "9c76d098-9a6a-4ab9-8dd5-b4c399bff13c",
+        "name": "Sablé tészta",
+        "ingredients": [
+          {
+            "id": "14c6dbef-0727-4379-865c-282da8c670ec",
+            "name": "liszt",
+            "quantity": 125,
+            "unit": "g"
+          },
+          {
+            "id": "aa178142-290b-48e1-90d2-a26bb17e6b53",
+            "name": "margarin",
+            "quantity": 75,
+            "unit": "g"
+          },
+          {
+            "id": "f7264cab-65ab-4cfb-8a05-bf57183db7e2",
+            "name": "porcukor",
+            "quantity": 50,
+            "unit": "g"
+          },
+          {
+            "id": "53fb78a6-22f4-459a-b76f-8ea6a9231342",
+            "name": "mandulaliszt",
+            "quantity": 15,
+            "unit": "g"
+          },
+          {
+            "id": "bd7114d0-04b1-4227-8577-3620ca4ef95c",
+            "name": "só",
+            "quantity": 1,
+            "unit": "csipet"
+          },
+          {
+            "id": "6410fc1f-706f-4356-819f-8c08472bd240",
+            "name": "tojássárgája",
+            "quantity": 20,
+            "unit": "g"
+          }
+        ]
+      },
+      {
+        "id": "25952978-714c-4dd9-ab41-8325dc4205dd",
+        "name": "Túrótöltelék",
+        "ingredients": [
+          {
+            "id": "21258b71-5f2f-4e1e-8106-9cf4e6f3ca5e",
+            "name": "túró",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "id": "4a36bc9e-835c-4dc7-9a7c-142a3ebdbafc",
+            "name": "porcukor",
+            "quantity": 20,
+            "unit": "g"
+          },
+          {
+            "id": "db03686d-cb74-4f3b-99d4-564df18fbd81",
+            "name": "vaníliás cukor",
+            "quantity": 3,
+            "unit": "g",
+            "uncertain": true,
+            "note": "A mennyiség és a rövidítés ellenőrzendő."
+          },
+          {
+            "id": "0e7d5a5b-252d-4cee-b372-fade7b5d1195",
+            "name": "citrom",
+            "quantity": null,
+            "unit": "",
+            "uncertain": true,
+            "note": "A mennyiség nincs feltüntetve."
+          },
+          {
+            "id": "efdfc787-bfb7-4825-ad0b-c300d46a291e",
+            "name": "tejszínhab",
+            "quantity": null,
+            "unit": "g",
+            "uncertain": true,
+            "note": "A mennyiség 50 vagy 80 g-nak olvasható; a megnevezés is ellenőrzendő."
+          }
+        ]
+      },
+      {
+        "id": "cc5ef98e-ce84-4956-a66d-2940bf6c2c0a",
+        "name": "Tojáshab",
+        "ingredients": [
+          {
+            "id": "b488b597-45f1-40cf-8760-b99713b478c4",
+            "name": "tojásfehérje",
+            "quantity": 1,
+            "unit": "db"
+          },
+          {
+            "id": "de70cdcd-7db8-4cc9-81d2-688c1f9bcd78",
+            "name": "kristálycukor",
+            "quantity": 60,
+            "unit": "g"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      "A sablé tészta hozzávalóit összegyúrjuk.",
+      "A túrótöltelék felsorolt hozzávalóit a kézirat szerint összetörjük.",
+      "A tojásfehérjét és kristálycukrot a kézirat szerint csípősre melegítjük, majd habosítjuk."
+    ],
+    "notes": "",
+    "transcriptionNotes": "A sütésnél 160 fok, 20 perc szerepel; a lap nem pontosítja, melyik rétegre vonatkozik. A tészta alatt „+ krém” megjegyzés olvasható, de külön krémleírás nincs. A töltelék utolsó sorában a mennyiség és az összetevő is ellenőrzendő (50 vagy 80 g, feltehetően tejszínhab). Az összeállítás lépései nincsenek részletezve. A hozam nincs megadva: 1 adag a teljes recept helyőrzője.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:41:42.501400+00:00",
+    "updatedAt": "2026-11-28T08:41:42.501400+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "kardamombullar",
+    "slug": "kardamombullar",
+    "name": "Kardamombullar",
+    "description": "Kézzel írt recept alapján; az átírás ellenőrzendő.",
+    "category": "Péksütemények",
+    "tags": [
+      "kézirat"
+    ],
+    "sourceImages": [],
+    "servings": 20,
+    "yieldUnit": "db",
+    "bakingStages": [
+      {
+        "temperature": 220,
+        "minutes": 8
+      }
+    ],
+    "groups": [
+      {
+        "id": "ea39ea81-07f6-4413-834c-49d2a7abaad2",
+        "name": "Tészta",
+        "ingredients": [
+          {
+            "id": "d87b6e1c-ce26-4133-9ebc-30ac89202257",
+            "name": "tej",
+            "quantity": 250,
+            "unit": "ml"
+          },
+          {
+            "id": "75294344-5462-4dd8-8adc-e3021cd6270c",
+            "name": "élesztőpor",
+            "quantity": 7,
+            "unit": "g"
+          },
+          {
+            "id": "0e187697-bc8e-4501-92b9-f3e937e63cad",
+            "name": "cukor",
+            "quantity": 1,
+            "unit": "tk"
+          },
+          {
+            "id": "c3f50cbe-b97d-4d27-8d7e-be055d2082f1",
+            "name": "liszt",
+            "quantity": 400,
+            "unit": "g"
+          },
+          {
+            "id": "05e0566e-3229-4089-9527-b32d27c51ed2",
+            "name": "kardamom",
+            "quantity": 1,
+            "unit": "tk"
+          },
+          {
+            "id": "25b9295d-cfc9-4227-a037-a1bc35ecce18",
+            "name": "só",
+            "quantity": 0.25,
+            "unit": "tk"
+          },
+          {
+            "id": "a806b055-6f1a-45cc-8ae3-78767ee7e06a",
+            "name": "cukor",
+            "quantity": 60,
+            "unit": "g"
+          },
+          {
+            "id": "89938119-5d63-45d6-aa7b-092c3e5ef8fb",
+            "name": "vaj",
+            "quantity": 75,
+            "unit": "g"
+          }
+        ]
+      },
+      {
+        "id": "b8f84591-c90c-44f0-b654-4f67618ffd73",
+        "name": "Töltelék",
+        "ingredients": [
+          {
+            "id": "4241ffd3-de29-4dc3-a1fa-75c9ddeaa056",
+            "name": "vaj",
+            "quantity": 63,
+            "unit": "g"
+          },
+          {
+            "id": "66b20c14-81a0-4a76-a101-442322b62a05",
+            "name": "barnacukor",
+            "quantity": 63,
+            "unit": "g"
+          },
+          {
+            "id": "8c990a65-4dac-4f29-9068-8d619198158a",
+            "name": "kardamom",
+            "quantity": 1.5,
+            "unit": "tk"
+          }
+        ]
+      },
+      {
+        "id": "f948714b-e556-475b-9406-935060e1f698",
+        "name": "Glazúr",
+        "ingredients": [
+          {
+            "id": "89fac869-2e73-425a-951b-aa4d4dfb6968",
+            "name": "víz",
+            "quantity": 60,
+            "unit": "g",
+            "uncertain": true,
+            "note": "A szám ellenőrzendő."
+          },
+          {
+            "id": "e98080a1-c60e-4bda-a4da-720550cdcf43",
+            "name": "cukor",
+            "quantity": 50,
+            "unit": "g",
+            "uncertain": true,
+            "note": "50 vagy 60 g: a kézírás ellenőrzendő."
+          }
+        ]
+      },
+      {
+        "id": "bb8aa08e-b727-4a47-8cfe-4f28a23eefde",
+        "name": "Szórás",
+        "ingredients": [
+          {
+            "id": "13841008-e223-48f4-bbd5-124596ea3de0",
+            "name": "cukor",
+            "quantity": null,
+            "unit": "",
+            "uncertain": true,
+            "note": "A mennyiség nincs megadva."
+          },
+          {
+            "id": "1413bf7a-7afc-4d23-a714-c9d54c7b0297",
+            "name": "kardamom",
+            "quantity": null,
+            "unit": "",
+            "uncertain": true,
+            "note": "A mennyiség nincs megadva."
+          }
+        ]
+      }
+    ],
+    "steps": [
+      "A tejet, élesztőport és 1 tk cukrot felfuttatjuk.",
+      "Hozzáadjuk a lisztet, kardamomot, sót és cukrot; a 75 g vajat puhán adagoljuk.",
+      "40 perc pihentetés.",
+      "A szobahőmérsékletű töltelék vaját, barnacukrát és kardamomját összekeverjük.",
+      "A glazúr vizét és cukrát felforraljuk; a kézirat szerint lekenjük, de ennek időzítése nem egyértelmű.",
+      "Cukorral és kardamommal szórjuk.",
+      "220 fokon 8 percig sütjük."
+    ],
+    "notes": "",
+    "transcriptionNotes": "A lap kb. 20 darabot jelöl. A formázást és a töltelék felvitelének sorrendjét a feljegyzés nem részletezi. A sütés, kenés és szórás pontos sorrendje nem egyértelmű; ellenőrizendő. A glazúr cukormennyisége 50 vagy 60 g lehet.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:41:42.501400+00:00",
+    "updatedAt": "2026-11-28T08:41:42.501400+00:00",
+    "restMinutes": 40
+  },
+  {
+    "schemaVersion": 1,
+    "id": "malnas-olivatorta",
+    "slug": "malnas-olivatorta",
+    "name": "Málnás olívatorta",
+    "description": "Kézzel írt recept alapján; az átírás ellenőrzendő.",
+    "category": "Torták",
+    "tags": [
+      "kézirat"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "adag",
+    "bakingStages": [
+      {
+        "temperature": 180,
+        "minutes": 45,
+        "note": "A lapon 160 °C 15–20 perc is szerepel; a szakaszok kapcsolata ellenőrzendő."
+      },
+      {
+        "temperature": 160,
+        "minutes": 15,
+        "note": "15–20 perc; lehet alternatíva vagy további szakasz, ellenőrzendő."
+      }
+    ],
+    "groups": [
+      {
+        "id": "e5c2722d-f834-4799-ba91-64afee17a234",
+        "name": "Tészta",
+        "ingredients": [
+          {
+            "id": "de42f0d8-875f-43d7-8bf9-16a159f50ca6",
+            "name": "tojás",
+            "quantity": 3,
+            "unit": "db"
+          },
+          {
+            "id": "926dafc6-2b25-40e2-931e-67fbf2746a34",
+            "name": "cukor",
+            "quantity": 225,
+            "unit": "g",
+            "uncertain": true,
+            "note": "A kéziraton alternatívaként „180?” szerepel."
+          },
+          {
+            "id": "cab20600-d8ec-46f8-a3d2-34911325e6eb",
+            "name": "citrom",
+            "quantity": null,
+            "unit": "",
+            "uncertain": true,
+            "note": "A mennyiség és a felhasznált rész nincs megadva."
+          },
+          {
+            "id": "f2cd8ee5-6dac-4bfb-892f-1e9393af5f9e",
+            "name": "vanília",
+            "quantity": null,
+            "unit": "",
+            "uncertain": true,
+            "note": "A mennyiség nincs megadva."
+          },
+          {
+            "id": "70bfb345-78b3-4627-8a38-9f221a141152",
+            "name": "só",
+            "quantity": 0.5,
+            "unit": "tk"
+          },
+          {
+            "id": "6298130f-44dc-4905-a8af-5cb673ce810e",
+            "name": "joghurt",
+            "quantity": 150,
+            "unit": "g"
+          },
+          {
+            "id": "f88ca615-b7fd-4627-9ca4-1cd75b2d6cd2",
+            "name": "olívaolaj",
+            "quantity": 120,
+            "unit": "g"
+          },
+          {
+            "id": "6f8790ed-0c1d-42c1-b52d-ee9d67cdeedb",
+            "name": "liszt",
+            "quantity": 225,
+            "unit": "",
+            "uncertain": true,
+            "note": "A gramm egység nem látható, ellenőrzendő."
+          },
+          {
+            "id": "bef1fab4-8f54-4b6a-88c2-3a8cb9551b74",
+            "name": "szódabikarbóna",
+            "quantity": 0.5,
+            "unit": "",
+            "uncertain": true,
+            "note": "Az egység nincs feltüntetve."
+          },
+          {
+            "id": "7acd192a-7312-4e60-90d4-7bd41bac9772",
+            "name": "sütőpor",
+            "quantity": 0.5,
+            "unit": "",
+            "uncertain": true,
+            "note": "Az egység nincs feltüntetve."
+          },
+          {
+            "id": "cc6883cf-9131-4f33-9153-3f6349d4b45d",
+            "name": "gyümölcs",
+            "quantity": null,
+            "unit": "",
+            "uncertain": true,
+            "note": "A mennyiség és pontos megnevezés nincs megadva."
+          }
+        ]
+      }
+    ],
+    "steps": [
+      "A száraz hozzávalók a keverőtálba kerülnek, majd a nedvesek.",
+      "Lapáttal éppen csak összekeverjük, spatulával befejezzük.",
+      "A lap szerint kb. három részre vágható."
+    ],
+    "notes": "",
+    "transcriptionNotes": "A cukornál 225 g mellett „180?” szerepel. A szódabikarbóna és sütőpor 1/2 mennyiségéhez nincs látható egység; ne feltételezd, hogy teáskanál. A lisztnél mértékegység nincs kiírva. A sütésnél a „20 + 15 p” áthúzva; alatta 180 °C 45 perc, majd 160 °C 15–20 perc olvasható, de nem egyértelmű, hogy egymást követő szakaszok vagy változatok. A krémnél nincs recept, csak egy rétegvázlat; a részletek nem lettek kitalálva. Az eredeti forma kb. 22 cm. A hozam nincs megadva: 1 adag a teljes torta helyőrzője.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:41:42.501400+00:00",
+    "updatedAt": "2026-11-28T08:41:42.501400+00:00",
+    "panDiameter": 22
+  },
+  {
+    "schemaVersion": 1,
+    "id": "granola",
+    "slug": "granola",
+    "name": "Granola",
+    "description": "Kézzel írt recept alapján; az átírás ellenőrzendő.",
+    "category": "Reggelik",
+    "tags": [
+      "kézirat"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "adag",
+    "bakingStages": [
+      {
+        "temperature": 150,
+        "minutes": 30,
+        "note": "Félidőben forgatni."
+      }
+    ],
+    "groups": [
+      {
+        "id": "1ac19e17-f3ba-4559-be28-3024f790996d",
+        "name": "Hozzávalók",
+        "ingredients": [
+          {
+            "id": "e50ed824-83b2-45b4-a568-8e1a66ee8331",
+            "name": "vaj",
+            "quantity": 60,
+            "unit": "g"
+          },
+          {
+            "id": "079b8e2f-315c-45f4-b213-be9a656f6887",
+            "name": "méz",
+            "quantity": null,
+            "unit": "ek",
+            "uncertain": true,
+            "note": "A kéziraton 2–3 evőkanál szerepel."
+          },
+          {
+            "id": "96be8cb9-36dc-4618-bbd8-b219a7666ae1",
+            "name": "tahini",
+            "quantity": 1.5,
+            "unit": "ek"
+          },
+          {
+            "id": "cbee8143-7d07-4589-863e-b13ecdf0f5e9",
+            "name": "zab és puffasztott tönköly",
+            "quantity": 300,
+            "unit": "g",
+            "uncertain": true,
+            "note": "A zab melletti rövidítés és a 300 g összetétele ellenőrzendő."
+          },
+          {
+            "id": "f1046ec9-00d0-413a-88d6-7ea13ea4305f",
+            "name": "magvak",
+            "quantity": null,
+            "unit": "",
+            "uncertain": true,
+            "note": "A mennyiség nincs megadva."
+          },
+          {
+            "id": "5062e104-c293-4621-96e6-05da54bba413",
+            "name": "só",
+            "quantity": null,
+            "unit": "",
+            "uncertain": true,
+            "note": "A mennyiség nincs megadva."
+          },
+          {
+            "id": "720314ec-fd4d-46e8-8420-2afcb0635d74",
+            "name": "fűszerek",
+            "quantity": null,
+            "unit": "",
+            "uncertain": true,
+            "note": "A mennyiség nincs megadva."
+          }
+        ]
+      }
+    ],
+    "steps": [
+      "A vajat, mézet és tahinit a kézirat szerint tűzre tesszük.",
+      "A zabot, puffasztott tönkölyt, magvakat, sót és fűszereket összekeverjük.",
+      "150 fokon 30 percig sütjük; félidőben forgatjuk."
+    ],
+    "notes": "",
+    "transcriptionNotes": "A méz 2–3 evőkanál; a pontos mennyiség nincs kiválasztva. A 300 g mellett a zab utáni rövidítés és a puffasztott tönköllyel való arány nem egyértelmű. A folyékony és száraz keverék összeöntését a lap külön nem írja le. A hozam nincs megadva: 1 adag a teljes recept helyőrzője. Ez külön recept a később várható kakaós granolától.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:41:42.501400+00:00",
+    "updatedAt": "2026-11-28T08:41:42.501400+00:00"
   }
 ]
