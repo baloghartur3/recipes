@@ -1231,5 +1231,1135 @@
     "verified": false,
     "createdAt": "2026-11-28T08:41:42.501400+00:00",
     "updatedAt": "2026-11-28T08:41:42.501400+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "kinder-paradiso",
+    "slug": "kinder-paradiso",
+    "name": "Kinder Paradiso",
+    "description": "Kéziratos recept – részletes átírásra vár.",
+    "category": "Desszertek",
+    "tags": [
+      "kézirat",
+      "átírásra vár"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [],
+    "groups": [],
+    "steps": [],
+    "notes": "",
+    "transcriptionNotes": "A kézirat fényképe megtekinthető az „Eredeti kézirat” résznél. A hozzávalók és az elkészítés részletes átírása még nem készült el; a feltüntetett egy teljes recept helyőrző, a tényleges hozam nem ismert.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "karfiol-egetett",
+    "slug": "karfiol-egetett",
+    "name": "Égetett karfiol",
+    "description": "Kéziratos recept – részletes átírásra vár.",
+    "category": "Sós ételek",
+    "tags": [
+      "kézirat",
+      "átírásra vár"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [],
+    "groups": [],
+    "steps": [],
+    "notes": "",
+    "transcriptionNotes": "A kézirat fényképe megtekinthető az „Eredeti kézirat” résznél. A hozzávalók és az elkészítés részletes átírása még nem készült el; a feltüntetett egy teljes recept helyőrző, a tényleges hozam nem ismert.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "kokusztekercs",
+    "slug": "kokusztekercs",
+    "name": "Kókusztekercs",
+    "description": "Kéziratos recept – részletes átírásra vár.",
+    "category": "Desszertek",
+    "tags": [
+      "kézirat",
+      "átírásra vár"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [],
+    "groups": [],
+    "steps": [],
+    "notes": "",
+    "transcriptionNotes": "A kézirat fényképe megtekinthető az „Eredeti kézirat” résznél. A hozzávalók és az elkészítés részletes átírása még nem készült el; a feltüntetett egy teljes recept helyőrző, a tényleges hozam nem ismert.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "brownie-keksz",
+    "slug": "brownie-keksz",
+    "name": "Brownie keksz",
+    "description": "Kéziratos recept – részletes átírásra vár.",
+    "category": "Desszertek",
+    "tags": [
+      "kézirat",
+      "átírásra vár"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [],
+    "groups": [],
+    "steps": [],
+    "notes": "",
+    "transcriptionNotes": "A kézirat fényképe megtekinthető az „Eredeti kézirat” résznél. A hozzávalók és az elkészítés részletes átírása még nem készült el; a feltüntetett egy teljes recept helyőrző, a tényleges hozam nem ismert.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "amerikai-palacsinta",
+    "slug": "amerikai-palacsinta",
+    "name": "Amerikai palacsinta",
+    "description": "Kéziratos recept – részletes átírásra vár.",
+    "category": "Reggelik",
+    "tags": [
+      "kézirat",
+      "átírásra vár"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [],
+    "groups": [],
+    "steps": [],
+    "notes": "",
+    "transcriptionNotes": "A kézirat fényképe megtekinthető az „Eredeti kézirat” résznél. A hozzávalók és az elkészítés részletes átírása még nem készült el; a feltüntetett egy teljes recept helyőrző, a tényleges hozam nem ismert.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "kalacs",
+    "slug": "kalacs",
+    "name": "Kalács",
+    "description": "Kéziratos recept – részletes átírásra vár.",
+    "category": "Péksütemények",
+    "tags": [
+      "kézirat",
+      "átírásra vár"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [],
+    "groups": [],
+    "steps": [],
+    "notes": "",
+    "transcriptionNotes": "A kézirat fényképe megtekinthető az „Eredeti kézirat” résznél. A hozzávalók és az elkészítés részletes átírása még nem készült el; a feltüntetett egy teljes recept helyőrző, a tényleges hozam nem ismert.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "chocolate-chip-cookie",
+    "slug": "chocolate-chip-cookie",
+    "name": "Chocolate chip cookie",
+    "description": "Kéziratos recept – részletes átírásra vár.",
+    "category": "Desszertek",
+    "tags": [
+      "kézirat",
+      "átírásra vár"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [],
+    "groups": [],
+    "steps": [],
+    "notes": "",
+    "transcriptionNotes": "A kézirat fényképe megtekinthető az „Eredeti kézirat” résznél. A hozzávalók és az elkészítés részletes átírása még nem készült el; a feltüntetett egy teljes recept helyőrző, a tényleges hozam nem ismert.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "sajtos-pogi",
+    "slug": "sajtos-pogi",
+    "name": "Sajtos pogi",
+    "description": "Kéziratos recept – részletes átírásra vár.",
+    "category": "Péksütemények",
+    "tags": [
+      "kézirat",
+      "átírásra vár"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [],
+    "groups": [],
+    "steps": [],
+    "notes": "",
+    "transcriptionNotes": "A kézirat fényképe megtekinthető az „Eredeti kézirat” résznél. A hozzávalók és az elkészítés részletes átírása még nem készült el; a feltüntetett egy teljes recept helyőrző, a tényleges hozam nem ismert.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "csokis-pofi",
+    "slug": "csokis-pofi",
+    "name": "Csokis pofi",
+    "description": "Kéziratos recept – részletes átírásra vár.",
+    "category": "Desszertek",
+    "tags": [
+      "kézirat",
+      "átírásra vár"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [],
+    "groups": [],
+    "steps": [],
+    "notes": "",
+    "transcriptionNotes": "A kézirat fényképe megtekinthető az „Eredeti kézirat” résznél. A hozzávalók és az elkészítés részletes átírása még nem készült el; a feltüntetett egy teljes recept helyőrző, a tényleges hozam nem ismert.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "banankenyer",
+    "slug": "banankenyer",
+    "name": "Banánkenyér",
+    "description": "Kéziratos recept – részletes átírásra vár.",
+    "category": "Desszertek",
+    "tags": [
+      "kézirat",
+      "átírásra vár"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [],
+    "groups": [],
+    "steps": [],
+    "notes": "",
+    "transcriptionNotes": "A kézirat fényképe megtekinthető az „Eredeti kézirat” résznél. A hozzávalók és az elkészítés részletes átírása még nem készült el; a feltüntetett egy teljes recept helyőrző, a tényleges hozam nem ismert.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "muszaka",
+    "slug": "muszaka",
+    "name": "Muszaka",
+    "description": "Kéziratos recept – részletes átírásra vár.",
+    "category": "Sós ételek",
+    "tags": [
+      "kézirat",
+      "átírásra vár"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [],
+    "groups": [],
+    "steps": [],
+    "notes": "",
+    "transcriptionNotes": "A kézirat fényképe megtekinthető az „Eredeti kézirat” résznél. A hozzávalók és az elkészítés részletes átírása még nem készült el; a feltüntetett egy teljes recept helyőrző, a tényleges hozam nem ismert.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "citromos-suti",
+    "slug": "citromos-suti",
+    "name": "Citromos süti",
+    "description": "Kéziratos recept – részletes átírásra vár.",
+    "category": "Desszertek",
+    "tags": [
+      "kézirat",
+      "átírásra vár"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [],
+    "groups": [],
+    "steps": [],
+    "notes": "",
+    "transcriptionNotes": "A kézirat fényképe megtekinthető az „Eredeti kézirat” résznél. A hozzávalók és az elkészítés részletes átírása még nem készült el; a feltüntetett egy teljes recept helyőrző, a tényleges hozam nem ismert.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "nutella-swirl-cookies",
+    "slug": "nutella-swirl-cookies",
+    "name": "Nutella swirl cookies",
+    "description": "Kéziratos recept – részletes átírásra vár.",
+    "category": "Desszertek",
+    "tags": [
+      "kézirat",
+      "átírásra vár"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [],
+    "groups": [],
+    "steps": [],
+    "notes": "",
+    "transcriptionNotes": "A kézirat fényképe megtekinthető az „Eredeti kézirat” résznél. A hozzávalók és az elkészítés részletes átírása még nem készült el; a feltüntetett egy teljes recept helyőrző, a tényleges hozam nem ismert.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "pizza",
+    "slug": "pizza",
+    "name": "Pizza",
+    "description": "Kéziratos recept – részletes átírásra vár.",
+    "category": "Sós ételek",
+    "tags": [
+      "kézirat",
+      "átírásra vár"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [],
+    "groups": [],
+    "steps": [],
+    "notes": "",
+    "transcriptionNotes": "A kézirat fényképe megtekinthető az „Eredeti kézirat” résznél. A hozzávalók és az elkészítés részletes átírása még nem készült el; a feltüntetett egy teljes recept helyőrző, a tényleges hozam nem ismert.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "csokis-keksz",
+    "slug": "csokis-keksz",
+    "name": "Csokis keksz",
+    "description": "Kéziratos recept – részletes átírásra vár.",
+    "category": "Desszertek",
+    "tags": [
+      "kézirat",
+      "átírásra vár"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [],
+    "groups": [],
+    "steps": [],
+    "notes": "",
+    "transcriptionNotes": "A kézirat fényképe megtekinthető az „Eredeti kézirat” résznél. A hozzávalók és az elkészítés részletes átírása még nem készült el; a feltüntetett egy teljes recept helyőrző, a tényleges hozam nem ismert.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "kifli",
+    "slug": "kifli",
+    "name": "Kifli",
+    "description": "Kéziratos recept – részletes átírásra vár.",
+    "category": "Péksütemények",
+    "tags": [
+      "kézirat",
+      "átírásra vár"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [],
+    "groups": [],
+    "steps": [],
+    "notes": "",
+    "transcriptionNotes": "A kézirat fényképe megtekinthető az „Eredeti kézirat” résznél. A hozzávalók és az elkészítés részletes átírása még nem készült el; a feltüntetett egy teljes recept helyőrző, a tényleges hozam nem ismert.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "sajtos-stangli",
+    "slug": "sajtos-stangli",
+    "name": "Sajtos stangli",
+    "description": "Kéziratos recept – részletes átírásra vár.",
+    "category": "Péksütemények",
+    "tags": [
+      "kézirat",
+      "átírásra vár"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [],
+    "groups": [],
+    "steps": [],
+    "notes": "",
+    "transcriptionNotes": "A kézirat fényképe megtekinthető az „Eredeti kézirat” résznél. A hozzávalók és az elkészítés részletes átírása még nem készült el; a feltüntetett egy teljes recept helyőrző, a tényleges hozam nem ismert.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "vaniliasodo",
+    "slug": "vaniliasodo",
+    "name": "Vaníliasodó",
+    "description": "Kéziratos recept – részletes átírásra vár.",
+    "category": "Desszertek",
+    "tags": [
+      "kézirat",
+      "átírásra vár"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [],
+    "groups": [],
+    "steps": [],
+    "notes": "",
+    "transcriptionNotes": "A kézirat fényképe megtekinthető az „Eredeti kézirat” résznél. A hozzávalók és az elkészítés részletes átírása még nem készült el; a feltüntetett egy teljes recept helyőrző, a tényleges hozam nem ismert.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "kakaos-kekszrud",
+    "slug": "kakaos-kekszrud",
+    "name": "Kakaós kekszrúd",
+    "description": "Kéziratos recept – részletes átírásra vár.",
+    "category": "Desszertek",
+    "tags": [
+      "kézirat",
+      "átírásra vár"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [],
+    "groups": [],
+    "steps": [],
+    "notes": "",
+    "transcriptionNotes": "A kézirat fényképe megtekinthető az „Eredeti kézirat” résznél. A hozzávalók és az elkészítés részletes átírása még nem készült el; a feltüntetett egy teljes recept helyőrző, a tényleges hozam nem ismert.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "zserbo",
+    "slug": "zserbo",
+    "name": "Zserbó",
+    "description": "Kéziratos recept – részletes átírásra vár.",
+    "category": "Desszertek",
+    "tags": [
+      "kézirat",
+      "átírásra vár"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [],
+    "groups": [],
+    "steps": [],
+    "notes": "",
+    "transcriptionNotes": "A kézirat fényképe megtekinthető az „Eredeti kézirat” résznél. A hozzávalók és az elkészítés részletes átírása még nem készült el; a feltüntetett egy teljes recept helyőrző, a tényleges hozam nem ismert.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "gundel-palacsinta",
+    "slug": "gundel-palacsinta",
+    "name": "Gundel palacsinta",
+    "description": "Kéziratos recept – részletes átírásra vár.",
+    "category": "Desszertek",
+    "tags": [
+      "kézirat",
+      "átírásra vár"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [],
+    "groups": [],
+    "steps": [],
+    "notes": "",
+    "transcriptionNotes": "A kézirat fényképe megtekinthető az „Eredeti kézirat” résznél. A hozzávalók és az elkészítés részletes átírása még nem készült el; a feltüntetett egy teljes recept helyőrző, a tényleges hozam nem ismert.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "babka-teszta",
+    "slug": "babka-teszta",
+    "name": "Babka tészta",
+    "description": "Kéziratos recept – részletes átírásra vár.",
+    "category": "Péksütemények",
+    "tags": [
+      "kézirat",
+      "átírásra vár"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [],
+    "groups": [],
+    "steps": [],
+    "notes": "",
+    "transcriptionNotes": "A kézirat fényképe megtekinthető az „Eredeti kézirat” résznél. A hozzávalók és az elkészítés részletes átírása még nem készült el; a feltüntetett egy teljes recept helyőrző, a tényleges hozam nem ismert.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "gozgomboc",
+    "slug": "gozgomboc",
+    "name": "Gőzgombóc",
+    "description": "Kéziratos recept – részletes átírásra vár.",
+    "category": "Desszertek",
+    "tags": [
+      "kézirat",
+      "átírásra vár"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [],
+    "groups": [],
+    "steps": [],
+    "notes": "",
+    "transcriptionNotes": "A kézirat fényképe megtekinthető az „Eredeti kézirat” résznél. A hozzávalók és az elkészítés részletes átírása még nem készült el; a feltüntetett egy teljes recept helyőrző, a tényleges hozam nem ismert.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "meggyes-piskota",
+    "slug": "meggyes-piskota",
+    "name": "Meggyes piskóta",
+    "description": "Kéziratos recept – részletes átírásra vár.",
+    "category": "Desszertek",
+    "tags": [
+      "kézirat",
+      "átírásra vár"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [],
+    "groups": [],
+    "steps": [],
+    "notes": "",
+    "transcriptionNotes": "A kézirat fényképe megtekinthető az „Eredeti kézirat” résznél. A hozzávalók és az elkészítés részletes átírása még nem készült el; a feltüntetett egy teljes recept helyőrző, a tényleges hozam nem ismert.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "burtos-sajtos-falatok",
+    "slug": "burtos-sajtos-falatok",
+    "name": "Sajtos falatok (cím ellenőrzendő)",
+    "description": "Kéziratos recept – részletes átírásra vár.",
+    "category": "Péksütemények",
+    "tags": [
+      "kézirat",
+      "átírásra vár"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [],
+    "groups": [],
+    "steps": [],
+    "notes": "",
+    "transcriptionNotes": "A kézirat fényképe megtekinthető az „Eredeti kézirat” résznél. A hozzávalók és az elkészítés részletes átírása még nem készült el; a feltüntetett egy teljes recept helyőrző, a tényleges hozam nem ismert.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "muhammara",
+    "slug": "muhammara",
+    "name": "Muhammara",
+    "description": "Kéziratos recept – részletes átírásra vár.",
+    "category": "Sós ételek",
+    "tags": [
+      "kézirat",
+      "átírásra vár"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [],
+    "groups": [],
+    "steps": [],
+    "notes": "",
+    "transcriptionNotes": "A kézirat fényképe megtekinthető az „Eredeti kézirat” résznél. A hozzávalók és az elkészítés részletes átírása még nem készült el; a feltüntetett egy teljes recept helyőrző, a tényleges hozam nem ismert.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "choco-chip-cookie-babo",
+    "slug": "choco-chip-cookie-babo",
+    "name": "Choco chip cookie – Babo",
+    "description": "Kéziratos recept – részletes átírásra vár.",
+    "category": "Desszertek",
+    "tags": [
+      "kézirat",
+      "átírásra vár"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [],
+    "groups": [],
+    "steps": [],
+    "notes": "",
+    "transcriptionNotes": "A kézirat fényképe megtekinthető az „Eredeti kézirat” résznél. A hozzávalók és az elkészítés részletes átírása még nem készült el; a feltüntetett egy teljes recept helyőrző, a tényleges hozam nem ismert.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "kokusz-kocka",
+    "slug": "kokusz-kocka",
+    "name": "Kókuszkocka",
+    "description": "Kéziratos recept – részletes átírásra vár.",
+    "category": "Desszertek",
+    "tags": [
+      "kézirat",
+      "átírásra vár"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [],
+    "groups": [],
+    "steps": [],
+    "notes": "",
+    "transcriptionNotes": "A kézirat fényképe megtekinthető az „Eredeti kézirat” résznél. A hozzávalók és az elkészítés részletes átírása még nem készült el; a feltüntetett egy teljes recept helyőrző, a tényleges hozam nem ismert.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "rugelach",
+    "slug": "rugelach",
+    "name": "Rugelach",
+    "description": "Kéziratos recept – részletes átírásra vár.",
+    "category": "Péksütemények",
+    "tags": [
+      "kézirat",
+      "átírásra vár"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [],
+    "groups": [],
+    "steps": [],
+    "notes": "",
+    "transcriptionNotes": "A kézirat fényképe megtekinthető az „Eredeti kézirat” résznél. A hozzávalók és az elkészítés részletes átírása még nem készült el; a feltüntetett egy teljes recept helyőrző, a tényleges hozam nem ismert.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "citromos-pite",
+    "slug": "citromos-pite",
+    "name": "Citromos pite",
+    "description": "Kéziratos recept – részletes átírásra vár.",
+    "category": "Torták",
+    "tags": [
+      "kézirat",
+      "átírásra vár"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [],
+    "groups": [],
+    "steps": [],
+    "notes": "",
+    "transcriptionNotes": "A kézirat fényképe megtekinthető az „Eredeti kézirat” résznél. A hozzávalók és az elkészítés részletes átírása még nem készült el; a feltüntetett egy teljes recept helyőrző, a tényleges hozam nem ismert.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "marble-loaf",
+    "slug": "marble-loaf",
+    "name": "Marble loaf",
+    "description": "Kéziratos recept – részletes átírásra vár.",
+    "category": "Desszertek",
+    "tags": [
+      "kézirat",
+      "átírásra vár"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [],
+    "groups": [],
+    "steps": [],
+    "notes": "",
+    "transcriptionNotes": "A kézirat fényképe megtekinthető az „Eredeti kézirat” résznél. A hozzávalók és az elkészítés részletes átírása még nem készült el; a feltüntetett egy teljes recept helyőrző, a tényleges hozam nem ismert.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "pogi",
+    "slug": "pogi",
+    "name": "Pogi",
+    "description": "Kéziratos recept – részletes átírásra vár.",
+    "category": "Péksütemények",
+    "tags": [
+      "kézirat",
+      "átírásra vár"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [],
+    "groups": [],
+    "steps": [],
+    "notes": "",
+    "transcriptionNotes": "A kézirat fényképe megtekinthető az „Eredeti kézirat” résznél. A hozzávalók és az elkészítés részletes átírása még nem készült el; a feltüntetett egy teljes recept helyőrző, a tényleges hozam nem ismert.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "lusta-retes",
+    "slug": "lusta-retes",
+    "name": "Lusta rétes",
+    "description": "Kézzel írt recept alapján; az átírás ellenőrzendő.",
+    "category": "Desszertek",
+    "tags": [
+      "kézirat"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [
+      {
+        "temperature": 190,
+        "minutes": 40
+      }
+    ],
+    "groups": [
+      {
+        "id": "05a54491-d216-46d0-9118-dc89191f5db4",
+        "name": "Tepsihez",
+        "ingredients": [
+          {
+            "id": "54c1cafb-fc79-4f23-9219-3b7ac485077a",
+            "name": "vaj",
+            "quantity": 20,
+            "unit": "g"
+          },
+          {
+            "id": "7def76e4-bb54-4ebd-9d30-6d47781f7098",
+            "name": "kristálycukor",
+            "quantity": 2,
+            "unit": "ek",
+            "uncertain": true,
+            "note": "A k. cuk. rövidítés ellenőrzendő."
+          }
+        ]
+      },
+      {
+        "id": "6989057d-21f5-4099-883b-c508ad05e0aa",
+        "name": "Száraz keverék",
+        "ingredients": [
+          {
+            "id": "e56bf504-729b-4fcc-8b86-d66ef4c4cb84",
+            "name": "liszt",
+            "quantity": 200,
+            "unit": "g"
+          },
+          {
+            "id": "a14134c3-6abc-48d7-b935-d79393465307",
+            "name": "porcukor",
+            "quantity": 160,
+            "unit": "g"
+          },
+          {
+            "id": "47e56c62-f2a9-44a6-a261-3f9698788495",
+            "name": "sütőpor",
+            "quantity": 10,
+            "unit": "g"
+          },
+          {
+            "id": "368eed23-6cc2-4395-968d-d5a974bb50aa",
+            "name": "vaníliás cukor",
+            "quantity": 12,
+            "unit": "g"
+          }
+        ]
+      },
+      {
+        "id": "ecf8fcf0-bb2c-4a10-a44e-da6d7bccc21d",
+        "name": "Töltelék és öntet",
+        "ingredients": [
+          {
+            "id": "443329ab-edd3-4e9b-a976-3d1e6c0aa8b6",
+            "name": "túró",
+            "quantity": 250,
+            "unit": "",
+            "uncertain": true,
+            "note": "A mértékegység nincs feltüntetve."
+          },
+          {
+            "id": "82d815f0-c3da-4c23-8c4a-1e5928f11a1d",
+            "name": "gyümölcs",
+            "quantity": null,
+            "unit": "",
+            "uncertain": true,
+            "note": "A mennyiség nincs megadva."
+          },
+          {
+            "id": "a9fa8f15-0c8c-44f2-b8f8-9268865721fe",
+            "name": "tojás",
+            "quantity": null,
+            "unit": "db",
+            "uncertain": true,
+            "note": "3–4 db a kéziraton."
+          },
+          {
+            "id": "bfe82d77-afd5-4eb4-91b2-2a0c35ed9ec9",
+            "name": "tej",
+            "quantity": 500,
+            "unit": "",
+            "uncertain": true,
+            "note": "A mértékegység nincs feltüntetve."
+          }
+        ]
+      }
+    ],
+    "steps": [
+      "A tepsit kivajazzuk, a cukorral leszórjuk.",
+      "A száraz hozzávalókat összekeverjük; a felét alulra szórjuk, a másik felét a végén.",
+      "A túró a lisztek közé, a gyümölcs a túróra kerül.",
+      "A tojást habosítjuk, a tejet beleöntjük; a felét a túró előtt, felét utána öntjük a kézirat szerint.",
+      "190 fokon 40 percig sütjük."
+    ],
+    "notes": "",
+    "transcriptionNotes": "A tojás 3–4 db, nem egyetlen biztos mennyiség. A túrónál és a tejnél nincs kiírt mértékegység; a hozam nincs megadva.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "sajttorta",
+    "slug": "sajttorta",
+    "name": "Sajttorta",
+    "description": "Kézzel írt recept alapján; az átírás ellenőrzendő.",
+    "category": "Torták",
+    "tags": [
+      "kézirat"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [],
+    "groups": [
+      {
+        "id": "00a0302a-899b-4c43-aa01-04631e932234",
+        "name": "Alap",
+        "ingredients": [
+          {
+            "id": "0d1eb02e-388b-4bc9-bb91-e26cf56fa978",
+            "name": "darált zabkeksz",
+            "quantity": 250,
+            "unit": "g"
+          },
+          {
+            "id": "77e89b49-0e17-4bc6-9454-0ae650497052",
+            "name": "olvasztott vaj",
+            "quantity": null,
+            "unit": "g",
+            "uncertain": true,
+            "note": "80–100 g a lapon."
+          }
+        ]
+      },
+      {
+        "id": "2e39599c-7950-4c16-a911-30e21400fdff",
+        "name": "Krém",
+        "ingredients": [
+          {
+            "id": "4aad4b36-5022-484f-a512-5764edf17a68",
+            "name": "sajt",
+            "quantity": 400,
+            "unit": "g",
+            "uncertain": true,
+            "note": "A sajt fajtája nincs megadva."
+          },
+          {
+            "id": "3f91fccd-cebc-4037-9cf0-104f29df8763",
+            "name": "tejszín",
+            "quantity": 200,
+            "unit": "g"
+          },
+          {
+            "id": "bd5cd206-3adf-4479-895b-94ca8eb1547e",
+            "name": "porcukor",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "id": "84723604-8350-46e1-b935-2ad94b958b13",
+            "name": "citromhéj",
+            "quantity": null,
+            "unit": "",
+            "uncertain": true,
+            "note": "A mennyiség nincs megadva."
+          },
+          {
+            "id": "5089fcfc-bf45-48b5-a902-957ffb6c06a5",
+            "name": "citromlé",
+            "quantity": null,
+            "unit": "",
+            "uncertain": true,
+            "note": "A mennyiség nincs megadva."
+          },
+          {
+            "id": "29261e1c-ae79-4a9b-9972-bd2b8cfa905f",
+            "name": "vaníliás cukor",
+            "quantity": null,
+            "unit": "",
+            "uncertain": true,
+            "note": "A mennyiség nincs megadva."
+          },
+          {
+            "id": "8b3b1c8d-3aa3-4c0d-a6dd-a3520ab6256d",
+            "name": "görög joghurt",
+            "quantity": 2,
+            "unit": "kanál",
+            "uncertain": true,
+            "note": "A sor és a kanál típusa ellenőrzendő."
+          },
+          {
+            "id": "b9162fac-4b52-4060-85e1-cc8631a1d27b",
+            "name": "zselatin",
+            "quantity": 5,
+            "unit": "g"
+          },
+          {
+            "id": "d3ffbf5c-4805-46e8-91a2-59be24cd0406",
+            "name": "víz",
+            "quantity": 15,
+            "unit": "g"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      "A darált zabkeksz és az olvasztott vaj az aljára és oldalára kerül.",
+      "A sajt, tejszín, porcukor, citrom és vaníliás cukor csoportja mellett „összekeverni hab fejjel” olvasható.",
+      "A zselatint és vizet melegítve belekeverjük."
+    ],
+    "notes": "",
+    "transcriptionNotes": "20 cm-es forma. A vaj 80–100 g; a 2 kanál görög joghurt sor olvasata és pontos egysége ellenőrzendő. A feljegyzés nem részletezi a hűtési időt.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00",
+    "panDiameter": 20
+  },
+  {
+    "schemaVersion": 1,
+    "id": "kakaos-granola",
+    "slug": "kakaos-granola",
+    "name": "Kakaós granola – ideiglenes cím",
+    "description": "Kézzel írt recept alapján; az átírás ellenőrzendő.",
+    "category": "Reggelik",
+    "tags": [
+      "kézirat"
+    ],
+    "sourceImages": [],
+    "servings": 1,
+    "yieldUnit": "teljes recept (hozam nem ismert)",
+    "bakingStages": [],
+    "groups": [
+      {
+        "id": "fc644c08-2b59-4f45-9c7f-1cde571e39b2",
+        "name": "Hozzávalók",
+        "ingredients": [
+          {
+            "id": "708f911f-02a0-4731-8d38-d3f46e686724",
+            "name": "zab",
+            "quantity": 500,
+            "unit": "g"
+          },
+          {
+            "id": "5cd8b57e-f6ef-4312-ae8d-d22c002f0c6f",
+            "name": "kakaó",
+            "quantity": 3,
+            "unit": "ek"
+          },
+          {
+            "id": "1510ae01-cd5f-46fa-8e34-2b044ab95b79",
+            "name": "édesítő",
+            "quantity": 80,
+            "unit": "g",
+            "uncertain": true,
+            "note": "A kéziratban +50 is szerepel; az összetevő neve ellenőrzendő."
+          },
+          {
+            "id": "25c3d60d-f636-42f0-997e-267102993d30",
+            "name": "méz",
+            "quantity": 85,
+            "unit": "g",
+            "uncertain": true,
+            "note": "A lapon +50 is szerepel."
+          },
+          {
+            "id": "9134cf9d-3022-4f1d-89ee-8b6a08d77564",
+            "name": "chia",
+            "quantity": 20,
+            "unit": "g"
+          },
+          {
+            "id": "e3cdd61b-a3f2-4cbc-bb79-db20827ba3d3",
+            "name": "puffasztott tönköly",
+            "quantity": 20,
+            "unit": "g"
+          },
+          {
+            "id": "e69ebc71-2f07-4a52-aa94-08d6429537a3",
+            "name": "kókuszreszelék",
+            "quantity": 10,
+            "unit": "g"
+          }
+        ]
+      }
+    ],
+    "steps": [],
+    "notes": "",
+    "transcriptionNotes": "A lapnak nincs címe; a „Kakaós granola” ideiglenes elnevezés. Az édesítő és méz melletti +50 értékek, továbbá a tápanyagra vonatkozó jegyzetek értelmezése ellenőrzendő. Az áthúzott „mag” megjegyzést nem vettük biztos hozzávalónak. Elkészítés és sütés nincs leírva. Ez külön recept a másik granolától.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00"
+  },
+  {
+    "schemaVersion": 1,
+    "id": "naan-kenyer",
+    "slug": "naan-kenyer",
+    "name": "Naan kenyér",
+    "description": "Kézzel írt recept alapján; az átírás ellenőrzendő.",
+    "category": "Kenyerek",
+    "tags": [
+      "kézirat"
+    ],
+    "sourceImages": [],
+    "servings": 10,
+    "yieldUnit": "db",
+    "bakingStages": [],
+    "groups": [
+      {
+        "id": "9d1e1b99-b43c-4b06-878b-859da4f6ec44",
+        "name": "Tészta",
+        "ingredients": [
+          {
+            "id": "2866ad15-9c6c-4d86-8dbb-3d3d2b3f40d5",
+            "name": "liszt",
+            "quantity": 500,
+            "unit": "g"
+          },
+          {
+            "id": "121d9140-ba28-453c-99b8-404710c2b6f4",
+            "name": "sütőpor",
+            "quantity": 1,
+            "unit": "csomag"
+          },
+          {
+            "id": "9a465a0e-0fe2-427b-b00b-c8eef7c74607",
+            "name": "élesztő",
+            "quantity": 1,
+            "unit": "csomag"
+          },
+          {
+            "id": "0d05bfd7-55d6-42a9-a097-0fa4d276c864",
+            "name": "víz",
+            "quantity": null,
+            "unit": "ml",
+            "uncertain": true,
+            "note": "Átírt érték; 180 ml-nek tűnik, ellenőrzendő."
+          },
+          {
+            "id": "f563dd7b-5bec-44b7-a6cc-e3e7072f907d",
+            "name": "joghurt",
+            "quantity": 200,
+            "unit": "g",
+            "uncertain": true,
+            "note": "A szám és az egység körül javítás látható."
+          },
+          {
+            "id": "ca023578-d972-4b59-b0b1-362805be88d6",
+            "name": "só",
+            "quantity": 1,
+            "unit": "ek"
+          },
+          {
+            "id": "df9b2f91-0c7e-4ac6-9f61-333dfa5533f7",
+            "name": "olaj",
+            "quantity": 2,
+            "unit": "ek"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      "Egy óra pihentetés.",
+      "10 részre gombócoljuk."
+    ],
+    "notes": "",
+    "transcriptionNotes": "10 darab. A vízmennyiség javított, 180 ml-nek tűnik; ne tekintsd biztosnak. A joghurt sorában is javítás van. A lap a sütést és a tészta összeállításának módját nem részletezi.",
+    "verified": false,
+    "createdAt": "2026-11-28T08:52:18.015417+00:00",
+    "updatedAt": "2026-11-28T08:52:18.015417+00:00",
+    "restMinutes": 60
   }
 ]
