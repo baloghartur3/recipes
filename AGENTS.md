@@ -2,6 +2,8 @@
 
 Hungarian, local-first personal cookbook PWA: React 19, TypeScript, Vite, Tailwind CSS, Lucide, IndexedDB. Deployed to GitHub Pages via `.github/workflows/deploy.yml` on push to `main`. Human-facing docs live in `README.md`. Keep it short and non-technical.
 
+**Open work:** `TODO.md` lists the recipe corrections still to do and how to make them. Read it before changing any recipe, and tick items off as you finish them.
+
 ## Commands
 
 Node 22+. Run all of these before considering a change done (CI runs the same):
