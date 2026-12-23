@@ -13,6 +13,7 @@ npm run lint && npm run typecheck && npm test && npm run build
 ## Layout
 
 - `src/App.tsx`: UI. `src/logic.ts`: scaling, shopping, nutrition. `src/db.ts`: persistence. `src/types.ts`: data model.
+- `src/Motif.tsx`: folk patterns (per category) shown when a recipe has no photo. `src/style.css`: styles; colours are variables at the top, with dark-mode values.
 - `src/seed.json`: published recipes. `src/seed-update.ts` + `src/previous-image-only-seed.json`: one-time seed upgrade.
 - `src/published-sources.json`: recipe ID → handwritten source images (`public/handwritten-sources/`).
 - `src/published-covers.json`: recipe ID → cover images (`public/recipe-covers/`).
