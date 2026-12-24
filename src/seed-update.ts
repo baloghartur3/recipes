@@ -12,12 +12,12 @@ export function isUnmodifiedSeed(stored:Recipe,previous:Recipe):boolean {
   return JSON.stringify(canonical(stored))===JSON.stringify(canonical(previous));
 }
 
-export async function updateSeeds(repository:RecipeRepository,next:Recipe[],old:Recipe[]):Promise<void> {
+export async function updateSeeds(repository:RecipeRepository,next:Recipe[],...baselines:Recipe[][]):Promise<void> {
   const existing=new Map((await repository.list()).map(r=>[r.id,r]));
-  const previous=new Map(old.map(r=>[r.id,r]));
+  const previous=baselines.flat();
   for(const recipe of next){
     const stored=existing.get(recipe.id);
-    const baseline=previous.get(recipe.id);
-    if(!stored||(baseline&&isUnmodifiedSeed(stored,baseline)))await repository.save(recipe);
+    // Any earlier published version counts as unedited; everything else is the user's own.
+    if(!stored||previous.some(baseline=>baseline.id===recipe.id&&isUnmodifiedSeed(stored,baseline)))await repository.save(recipe);
   }
 }

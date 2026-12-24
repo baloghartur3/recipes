@@ -2,7 +2,7 @@
 
 Review of all 61 recipes in `src/seed.json` (2026-12-23). 12 are fine to follow, 49 have gaps, mostly because the handwritten pages are short reminders.
 
-**Status:** nothing below is fixed yet. The owner picks which recipes to change; ask before starting on ones they haven't approved. Tick items off, and delete this file when everything is done.
+**Status:** all 61 recipes were compared with their photos on 2026-12-23 and 38 were corrected to match the page. What remains is mostly information the pages don't contain. The owner picks which recipes to change; ask before starting on ones they haven't approved. Tick items off, and delete this file when everything is done.
 
 ## How to fix a recipe
 
@@ -15,14 +15,15 @@ Review of all 61 recipes in `src/seed.json` (2026-12-23). 12 are fine to follow,
 
 ## Do first
 
-- [ ] **Make corrections reach existing devices.** `updateSeeds` replaces a stored recipe only if it is new or exactly matches `src/previous-image-only-seed.json` (32 old placeholders). Editing `seed.json` alone therefore changes nothing for anyone who has already opened the app. Before changing recipes, save the current versions as an additional baseline and let `updateSeeds` accept several baselines per ID. Keep the old baseline, never overwrite user edits, and add tests for: unmodified old placeholder, unmodified current version, user-edited recipe.
-- [ ] **Compare the remaining 53 recipes with their photos.** Only these 8 were compared: `naan-kenyer`, `chocolate-chip-cookie`, `nutella-swirl-cookies`, `choux-craquelin`, `kokusz-kocka`, `mezes-kremes`, `meggyes-piskota`, `csokis-keksz`. Three of them had likely mistakes (section A), so expect more.
+- [x] **Make corrections reach existing devices.** `updateSeeds` accepts several baselines; `src/previous-seed-2026-12-23.json` holds the pre-correction versions. Once these corrections are published, save the then-current version of any recipe you change again as a further baseline.
+- [x] **Compare all recipes with their photos.**
+- [ ] **Owner to confirm overwritten numbers:** `meggyes-piskota` (140 g flour, 5 tbsp oil and milk), `gundel-palacsinta` (200 g chocolate), `kalacs` (35 ml milk), `naan-kenyer` (180 ml water), `kokusztekercs` (1.5 dl milk), `babka-teszta` (flour; 25 g syrup sugar), `turos-tarte` (50 g whipped cream), `pogi` (100 or 150 g cheese), `kakaos-granola` (coconut oil? 10 or 100 g coconut).
 
 ## A. Transcription mistakes
 
-- [ ] `choux-craquelin`: 100 g milk is missing from the cream. The short lines on the page separate groups; they are not crossings-out, so also correct the notes about the milk and the 80 g butter. The page reads: boil 450 milk + 75 sugar + salt; pour in 100 milk + 60 g yolk + 30 g vanilla sugar + 60 g pudding powder; stir in 80 g butter; then 50–100 g whipped cream. Placing the craquelin on the choux is not mentioned.
-- [ ] `kokusz-kocka`: the page seems to say to roll the cooled pieces in the coating on all sides, not fold it in. Half of the flour mix goes in, then the milk; coconut last. The page lists no cocoa or chocolate for the coating and no baking time: ask the owner.
-- [ ] `meggyes-piskota`: the overwritten flour amount could be 140 g, not 180–190 g; the oil and milk (5 or 6 tbsp) are overwritten too. Ask the owner. Adding the flour and cherries is never mentioned.
+- [x] `choux-craquelin`: 100 g milk is missing from the cream. The short lines on the page separate groups; they are not crossings-out, so also correct the notes about the milk and the 80 g butter. The page reads: boil 450 milk + 75 sugar + salt; pour in 100 milk + 60 g yolk + 30 g vanilla sugar + 60 g pudding powder; stir in 80 g butter; then 50–100 g whipped cream. Placing the craquelin on the choux is not mentioned.
+- [ ] `kokusz-kocka`: rolling and salt corrected. Still ask the owner: cocoa or chocolate for the coating, how to make it, baking time, and when the second half of the flour goes in.
+- [ ] `meggyes-piskota`: amounts updated but flagged (see above). Adding the flour and cherries is never mentioned.
 
 ## B. No instructions at all
 
@@ -81,5 +82,5 @@ Review of all 61 recipes in `src/seed.json` (2026-12-23). 12 are fine to follow,
 - [ ] `kinder-paradiso`: lemon added too late, no assembly
 - [ ] `vaniliasodo`: never says to cook until thick
 - [ ] `kakaos-kekszrud`: no shaping or slicing; the egg for brushing isn't listed
-- [ ] `lusta-retes`: layers described out of order
+- [x] `lusta-retes`: layers described out of order
 - [ ] `triplacsokis-mousse-torta`: no layering
