@@ -20,4 +20,9 @@ export async function updateSeeds(repository:RecipeRepository,next:Recipe[],...b
     // Any earlier published version counts as unedited; everything else is the user's own.
     if(!stored||previous.some(baseline=>baseline.id===recipe.id&&isUnmodifiedSeed(stored,baseline)))await repository.save(recipe);
   }
+  // Recipes dropped from the published set are removed too, unless the user edited them.
+  const published=new Set(next.map(r=>r.id));
+  for(const stored of existing.values()){
+    if(!published.has(stored.id)&&previous.some(baseline=>baseline.id===stored.id&&isUnmodifiedSeed(stored,baseline)))await repository.remove(stored.id);
+  }
 }

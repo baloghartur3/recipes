@@ -1,6 +1,6 @@
 # TODO: recipe corrections
 
-Review of all 61 recipes in `src/seed.json` (2026-12-23). 12 are fine to follow, 49 have gaps, mostly because the handwritten pages are short reminders.
+Review of all 61 recipes then in `src/seed.json` (2026-12-23); three were removed at the owner's request on 2026-12-26. 12 are fine to follow, 49 have gaps, mostly because the handwritten pages are short reminders.
 
 **Status:** all 61 recipes were compared with their photos on 2026-12-23 and 38 were corrected to match the page. What remains is mostly information the pages don't contain. The owner picks which recipes to change; ask before starting on ones they haven't approved. Tick items off, and delete this file when everything is done.
 
@@ -15,7 +15,7 @@ Review of all 61 recipes in `src/seed.json` (2026-12-23). 12 are fine to follow,
 
 ## Do first
 
-- [x] **Make corrections reach existing devices.** `updateSeeds` accepts several baselines; `src/previous-seed-2026-12-23.json` holds the pre-correction versions. Once these corrections are published, save the then-current version of any recipe you change again as a further baseline.
+- [x] **Make corrections reach existing devices.** `updateSeeds` accepts several baselines; `src/previous-seed-2026-12-23.json` holds the pre-correction versions, and `src/previous-seed-2026-12-26.json` those changed or removed on 2026-12-26. Once these corrections are published, save the then-current version of any recipe you change again as a further baseline.
 - [x] **Compare all recipes with their photos.**
 - [ ] **Owner to confirm overwritten numbers:** `meggyes-piskota` (140 g flour, 5 tbsp oil and milk), `gundel-palacsinta` (200 g chocolate), `kalacs` (35 ml milk), `naan-kenyer` (180 ml water), `kokusztekercs` (1.5 dl milk), `babka-teszta` (flour; 25 g syrup sugar), `turos-tarte` (50 g whipped cream), `pogi` (100 or 150 g cheese), `kakaos-granola` (coconut oil? 10 or 100 g coconut).
 
@@ -30,7 +30,6 @@ Review of all 61 recipes in `src/seed.json` (2026-12-23). 12 are fine to follow,
 - [ ] `amerikai-palacsinta`
 - [ ] `kakaos-granola`
 - [ ] `piskotatorta-17cm`
-- [ ] `brownie-batch2`
 - [ ] `malnas-sajttorta-batch2`
 - [ ] `haromcsokis-kremes-csokitorta`: one ingredient is also cut off in the photo
 - [ ] `mezes-kremes`: the cream also has an unnamed „20 dkg” on the page, probably sugar; ask the owner
@@ -72,7 +71,6 @@ Review of all 61 recipes in `src/seed.json` (2026-12-23). 12 are fine to follow,
 - [ ] `gundel-palacsinta`: making and filling the pancakes
 - [ ] `muhammara`: roasting time, several amounts
 - [ ] `sajttorta`: chilling time
-- [ ] `bejgli-ket-rud-dios`, `bejgli-ket-rud-makos`: filling, rolling, baking; `bejgli-bebe-negy-rud` has these
 
 ## F. Confusing or incomplete steps
 

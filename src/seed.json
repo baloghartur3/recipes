@@ -654,9 +654,8 @@
             "id": "d7f63753-173b-4dd4-9d04-31405f341a86",
             "name": "tej",
             "quantity": 450,
-            "unit": "",
-            "uncertain": true,
-            "note": "Az első adag tej, ezt forraljuk. A lapon nincs mértékegység."
+            "unit": "ml",
+            "note": "Az első adag tej, ezt forraljuk."
           },
           {
             "id": "afda8a08-a97b-40ff-8581-e0462bef58c4",
@@ -669,18 +668,15 @@
           {
             "id": "fe6ad341-ce0b-47fc-ae7f-1f20221bdff4",
             "name": "só",
-            "quantity": null,
-            "unit": "",
-            "uncertain": true,
-            "note": "A mennyiség nincs megadva."
+            "quantity": 1,
+            "unit": "csipet"
           },
           {
             "id": "2f350d23-9457-4c48-928d-67d663279522",
             "name": "tej",
             "quantity": 100,
-            "unit": "",
-            "uncertain": true,
-            "note": "A második adag tej, a sárgájával keverjük. A lapon nincs mértékegység."
+            "unit": "ml",
+            "note": "A második adag tej, a sárgájával keverjük."
           },
           {
             "id": "05bc60fa-d4f8-4405-b019-c240e9f8667d",
@@ -715,10 +711,9 @@
           {
             "id": "75de9c68-f31c-4ac9-9426-5be2a5aedbcf",
             "name": "tejszínhab",
-            "quantity": null,
+            "quantity": 50,
             "unit": "g",
-            "uncertain": true,
-            "note": "50–100 g a lap szerint."
+            "quantityMax": 100
           }
         ]
       }
@@ -730,16 +725,16 @@
       "Habzsákból kb. 2,5 cm-es köröket nyomunk.",
       "A craquelin hozzávalóit összegyúrjuk; 3–4 mm vastagra nyújtjuk, fagyasztjuk, majd 3 cm-es köröket készítünk.",
       "175 °C-on 24–28 percig sütjük.",
-      "A krémhez 450 tejet a kristálycukorral és a sóval felforralunk.",
-      "A másik 100 tejet, a tojássárgáját, a vaníliás cukrot és a pudingport a forró tejbe keverve besűrítjük.",
+      "A krémhez 450 ml tejet a kristálycukorral és a sóval felforralunk.",
+      "A másik 100 ml tejet, a tojássárgáját, a vaníliás cukrot és a pudingport a forró tejbe keverve besűrítjük.",
       "Belekeverjük a 80 g vajat.",
       "Végül 50–100 g tejszínhabot adunk hozzá."
     ],
     "notes": "",
-    "transcriptionNotes": "A krémnél a rövid vonalak a hozzávalók csoportjait választják el, nem áthúzások: a 100 tej és a 80 g vaj is a recept része. A tejek mellett nincs mértékegység. A lap nem írja le, mikor kerül a craquelin a tésztára. A hozam nem szerepel a lapon: 1 adag a teljes recept helyőrzője.",
+    "transcriptionNotes": "A krémnél a rövid vonalak a hozzávalók csoportjait választják el, nem áthúzások: a 100 ml tej és a 80 g vaj is a recept része. A lap nem írja le, mikor kerül a craquelin a tésztára. A hozam nem szerepel a lapon: 1 adag a teljes recept helyőrzője.",
     "verified": false,
     "createdAt": "2026-11-28T08:41:42.501400+00:00",
-    "updatedAt": "2026-12-23T00:00:00.000Z"
+    "updatedAt": "2026-12-26T00:00:00.000Z"
   },
   {
     "schemaVersion": 1,
@@ -2369,17 +2364,13 @@
             "id": "a18293cc-17a2-4358-b379-d37c9deb8385",
             "name": "citromaroma",
             "quantity": null,
-            "unit": "",
-            "uncertain": true,
-            "note": "A kézirat nem ad meg mennyiséget."
+            "unit": ""
           },
           {
             "id": "69469537-a2f7-4209-a05a-feb1bf77d339",
             "name": "kakukkfű",
             "quantity": null,
-            "unit": "",
-            "uncertain": true,
-            "note": "A kézirat nem ad meg mennyiséget."
+            "unit": ""
           },
           {
             "id": "77347c6c-0006-442c-b2b4-01167c893aa7",
@@ -2430,7 +2421,7 @@
     "transcriptionNotes": "A két sütési idő eltér. A 120 g vaj és olívaolaj aránya nincs megadva. A lap szerint négyzet alakú tepsibe.",
     "verified": false,
     "createdAt": "2026-11-28T08:52:18.015417+00:00",
-    "updatedAt": "2026-12-23T00:00:00.000Z"
+    "updatedAt": "2026-12-26T00:00:00.000Z"
   },
   {
     "schemaVersion": 1,
@@ -4949,79 +4940,6 @@
   },
   {
     "schemaVersion": 1,
-    "id": "brownie-batch2",
-    "slug": "brownie-batch2",
-    "name": "Brownie",
-    "description": "Kézzel írt recept alapján; az átírás ellenőrzendő.",
-    "category": "Desszertek",
-    "tags": [
-      "kézirat"
-    ],
-    "sourceImages": [],
-    "servings": 1,
-    "yieldUnit": "teljes recept (hozam nem ismert)",
-    "bakingStages": [],
-    "groups": [
-      {
-        "id": "84392aec-9e73-4b98-a8d0-284b5aed01bf",
-        "name": "Hozzávalók",
-        "ingredients": [
-          {
-            "id": "18209f34-9dcb-4bd3-90af-392e42b28595",
-            "name": "cukor",
-            "quantity": 200,
-            "unit": "g"
-          },
-          {
-            "id": "19342589-dc6a-4b47-927b-67ba90db478e",
-            "name": "csokoládé",
-            "quantity": 200,
-            "unit": "g"
-          },
-          {
-            "id": "58f46338-8515-4542-90e6-286bd83c4d2d",
-            "name": "vaj",
-            "quantity": 150,
-            "unit": "g"
-          },
-          {
-            "id": "14ee3b16-c65d-4cef-bda6-f6bc0a5eddba",
-            "name": "kakaópor",
-            "quantity": 40,
-            "unit": "g"
-          },
-          {
-            "id": "8b6be8a9-222c-48d6-8468-4b4b0870d6ed",
-            "name": "tojás",
-            "quantity": 4,
-            "unit": "db"
-          },
-          {
-            "id": "962f9a00-e1d3-43db-a188-1713d662e5a6",
-            "name": "liszt",
-            "quantity": 100,
-            "unit": "g"
-          },
-          {
-            "id": "0ee5c3fb-5f3f-41c1-90d2-7519b833951c",
-            "name": "só",
-            "quantity": null,
-            "unit": "",
-            "uncertain": true,
-            "note": "A mennyiség nincs megadva a lapon."
-          }
-        ]
-      }
-    ],
-    "steps": [],
-    "notes": "",
-    "transcriptionNotes": "A lapon csak a hozzávalók szerepelnek; elkészítés, sütési idő és hőmérséklet nincs megadva. A másik, ugyanazon lapon lévő málnás sajttorta külön recept.",
-    "verified": false,
-    "createdAt": "2026-11-28T10:35:48.101490+00:00",
-    "updatedAt": "2026-11-28T10:35:48.101490+00:00"
-  },
-  {
-    "schemaVersion": 1,
     "id": "malnas-sajttorta-batch2",
     "slug": "malnas-sajttorta-batch2",
     "name": "Málnás sajttorta",
@@ -5798,253 +5716,6 @@
     "verified": false,
     "createdAt": "2026-11-28T10:35:48.101490+00:00",
     "updatedAt": "2026-11-28T10:35:48.101490+00:00"
-  },
-  {
-    "schemaVersion": 1,
-    "id": "bejgli-ket-rud-dios",
-    "slug": "bejgli-ket-rud-dios",
-    "name": "Bejgli – két rúd, diós",
-    "description": "Kézzel írt recept alapján; az átírás ellenőrzendő.",
-    "category": "Péksütemények",
-    "tags": [
-      "kézirat"
-    ],
-    "sourceImages": [],
-    "servings": 2,
-    "yieldUnit": "db",
-    "bakingStages": [],
-    "groups": [
-      {
-        "id": "5bcb6db9-2fbe-4776-9b33-c052f00bb83d",
-        "name": "Tészta",
-        "ingredients": [
-          {
-            "id": "de84cfbd-1a84-4240-9eee-e7760ebb94ce",
-            "name": "liszt",
-            "quantity": 250,
-            "unit": "g"
-          },
-          {
-            "id": "8914acaf-b47e-471c-9b7b-84c6a75b2ef8",
-            "name": "vaj",
-            "quantity": 75,
-            "unit": "g",
-            "uncertain": true,
-            "note": "A szám javítottnak látszik."
-          },
-          {
-            "id": "ae17c7e5-fb2d-4daf-af2e-f175c5b643b6",
-            "name": "zsír",
-            "quantity": 50,
-            "unit": "g"
-          },
-          {
-            "id": "3cff66b8-ced8-4dd6-be6a-b3f026ddbcdb",
-            "name": "porcukor",
-            "quantity": 25,
-            "unit": "g"
-          },
-          {
-            "id": "429366e7-d191-47b8-a647-9a6507a1c7f1",
-            "name": "friss élesztő",
-            "quantity": 10,
-            "unit": "g"
-          },
-          {
-            "id": "5c0be5a0-7a60-4d5a-8e6e-83379f8162c8",
-            "name": "tojássárgája",
-            "quantity": 1,
-            "unit": "db"
-          },
-          {
-            "id": "0294391c-c0a7-4e14-954f-2cd76bb0483e",
-            "name": "tej",
-            "quantity": 0.5,
-            "unit": "dl"
-          },
-          {
-            "id": "723d3a8a-9259-467e-89b2-9930a904172b",
-            "name": "só",
-            "quantity": null,
-            "unit": "",
-            "uncertain": true,
-            "note": "A mennyiség nincs megadva a lapon."
-          }
-        ]
-      },
-      {
-        "id": "05acc2a2-1f08-492a-a394-ae087450fdf9",
-        "name": "Diós töltelék – választható",
-        "ingredients": [
-          {
-            "id": "955f2b98-cf6c-4798-8349-15a99abe74d4",
-            "name": "darált dió",
-            "quantity": 250,
-            "unit": "g"
-          },
-          {
-            "id": "39a717c8-b8c3-408b-a897-9c457a27e76f",
-            "name": "fahéj",
-            "quantity": 1,
-            "unit": "kk",
-            "note": "A lapon „kk” (kiskanál vagy kávéskanál) szerepel."
-          },
-          {
-            "id": "48b9c35d-23f3-4a0e-8a1f-4e4ba378f29e",
-            "name": "citromhéj",
-            "quantity": null,
-            "unit": "",
-            "uncertain": true,
-            "note": "A mennyiség nincs megadva a lapon."
-          },
-          {
-            "id": "c529b8f4-abb8-4b54-a3a2-cee031e194ac",
-            "name": "cukor",
-            "quantity": 150,
-            "unit": "g"
-          },
-          {
-            "id": "16f28608-4808-43b3-b1a4-0bd984e7f57d",
-            "name": "tej",
-            "quantity": null,
-            "unit": "dl",
-            "uncertain": true,
-            "note": "1,5–2 dl a kéziratban."
-          }
-        ]
-      }
-    ],
-    "steps": [
-      "A darált diót a fahéjjal, a citromhéjjal és a cukorral felforralt tejjel összekeverjük, kihűtjük.",
-      "A lisztet, vajat és zsírt sóval morzsásra dolgozzuk.",
-      "Az élesztőt a tejben kevés cukorral felfuttatjuk, beletesszük a tojássárgáját.",
-      "A tésztát a kézirat szerint fél órára hűtőbe tesszük; a töltelékeket pihentetjük."
-    ],
-    "notes": "",
-    "transcriptionNotes": "Két darabhoz. A diós és mákos töltelék a kéziraton külön változat; a másik változat külön receptben található. A tejmennyiségek tartományok, a tészta vajmennyisége javított. Sütési hőmérséklet és idő nincs megadva. Rudanként 245 g töltelék és 242 g tészta szerepel.",
-    "verified": false,
-    "createdAt": "2026-11-28T10:35:48.101490+00:00",
-    "updatedAt": "2026-12-23T00:00:00.000Z"
-  },
-  {
-    "schemaVersion": 1,
-    "id": "bejgli-ket-rud-makos",
-    "slug": "bejgli-ket-rud-makos",
-    "name": "Bejgli – két rúd, mákos",
-    "description": "Kézzel írt recept alapján; az átírás ellenőrzendő.",
-    "category": "Péksütemények",
-    "tags": [
-      "kézirat"
-    ],
-    "sourceImages": [],
-    "servings": 2,
-    "yieldUnit": "db",
-    "bakingStages": [],
-    "groups": [
-      {
-        "id": "b91f9e4c-7984-4e09-8796-fd2143cc9fe7",
-        "name": "Tészta",
-        "ingredients": [
-          {
-            "id": "6de8bc63-99bd-40da-8010-43935db35eaf",
-            "name": "liszt",
-            "quantity": 250,
-            "unit": "g"
-          },
-          {
-            "id": "d3dd1a4c-b330-4f6b-b8ba-997aae0c5431",
-            "name": "vaj",
-            "quantity": 75,
-            "unit": "g",
-            "uncertain": true,
-            "note": "A szám javítottnak látszik."
-          },
-          {
-            "id": "db5d168c-db20-41fb-a2e3-61f255266ff0",
-            "name": "zsír",
-            "quantity": 50,
-            "unit": "g"
-          },
-          {
-            "id": "52c19292-f1f6-4355-b04c-4f4a52e9874a",
-            "name": "porcukor",
-            "quantity": 25,
-            "unit": "g"
-          },
-          {
-            "id": "37ddef35-0a20-492b-92a6-f32565bb9d34",
-            "name": "friss élesztő",
-            "quantity": 10,
-            "unit": "g"
-          },
-          {
-            "id": "38b08901-207f-49af-9017-37386b22a8d7",
-            "name": "tojássárgája",
-            "quantity": 1,
-            "unit": "db"
-          },
-          {
-            "id": "52ef3da7-3f4c-42d9-820e-a7febe8e0df9",
-            "name": "tej",
-            "quantity": 0.5,
-            "unit": "dl"
-          },
-          {
-            "id": "1a91e111-5f3f-4bfb-a90a-429053f571d8",
-            "name": "só",
-            "quantity": null,
-            "unit": "",
-            "uncertain": true,
-            "note": "A mennyiség nincs megadva a lapon."
-          }
-        ]
-      },
-      {
-        "id": "80f30ac0-c9cc-44e8-b626-c32777ace1ca",
-        "name": "Mákos töltelék – választható",
-        "ingredients": [
-          {
-            "id": "6f18d797-1451-440d-8bfb-b0773fc85c0e",
-            "name": "mák",
-            "quantity": 250,
-            "unit": "g"
-          },
-          {
-            "id": "a4555f93-bc9f-4442-8ae5-16349be34695",
-            "name": "narancshéj",
-            "quantity": null,
-            "unit": "",
-            "uncertain": true,
-            "note": "A mennyiség nincs megadva a lapon."
-          },
-          {
-            "id": "20f700fa-4c60-4a8b-8586-9ff946db84f9",
-            "name": "cukor",
-            "quantity": 180,
-            "unit": "g"
-          },
-          {
-            "id": "6393e9b5-3667-4386-b4c4-f9c8458dadf4",
-            "name": "tej",
-            "quantity": null,
-            "unit": "dl",
-            "uncertain": true,
-            "note": "2,5–3 dl a kéziratban."
-          }
-        ]
-      }
-    ],
-    "steps": [
-      "A mákot a narancshéjjal és a cukorral felforralt tejjel összekeverjük, kihűtjük.",
-      "A lisztet, vajat és zsírt sóval morzsásra dolgozzuk.",
-      "Az élesztőt a tejben kevés cukorral felfuttatjuk, beletesszük a tojássárgáját.",
-      "A tésztát a kézirat szerint fél órára hűtőbe tesszük; a töltelékeket pihentetjük."
-    ],
-    "notes": "",
-    "transcriptionNotes": "Két darabhoz. A diós és mákos töltelék a kéziraton külön változat; a másik változat külön receptben található. A tejmennyiségek tartományok, a tészta vajmennyisége javított. Sütési hőmérséklet és idő nincs megadva. Rudanként 245 g töltelék és 242 g tészta szerepel.",
-    "verified": false,
-    "createdAt": "2026-11-28T10:35:48.101490+00:00",
-    "updatedAt": "2026-12-23T00:00:00.000Z"
   },
   {
     "schemaVersion": 1,

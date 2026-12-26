@@ -1,6 +1,7 @@
 import {describe,expect,it} from 'vitest';
 import previous from './previous-image-only-seed.json';
 import previousSeed from './previous-seed-2026-12-23.json';
+import previousSeedDecember26 from './previous-seed-2026-12-26.json';
 import latest from './seed.json';
 import {isUnmodifiedSeed,updateSeeds} from './seed-update';
 import {IndexedRepository} from './db';
@@ -45,7 +46,19 @@ describe('image-only seed upgrade',()=>{
     expect(stored.get('gundel-palacsinta')).toEqual(published.get('gundel-palacsinta'));
     expect(stored.get('naan-kenyer')).toEqual(edited);
   });
+  it('removes withdrawn recipes unless they were edited',async()=>{
+    const repo=new IndexedRepository();
+    const get=(id:string)=>structuredClone(previousSeedDecember26.find(r=>r.id===id)) as Recipe;
+    const edited={...get('bejgli-ket-rud-dios'),notes:'Saját jegyzet'};
+    await repo.save(get('brownie-batch2'));await repo.save(edited);
+    await updateSeeds(repo,latest as Recipe[],previous as Recipe[],previousSeed as Recipe[],previousSeedDecember26 as Recipe[]);
+    const ids=(await repo.list()).map(r=>r.id);
+    expect(ids).not.toContain('brownie-batch2');
+    expect(ids).toContain('bejgli-ket-rud-dios');
+    expect(ids).toContain('brownie-keksz');
+  });
   it('transcribes all previous image-only entries',()=>{
-    for(const old of previous){const current=latest.find(r=>r.id===old.id);expect(current).toBeDefined();expect(current!.groups.length).toBeGreaterThan(0);expect(current!.tags).not.toContain('átírásra vár');}
+    const withdrawn=['brownie-batch2','bejgli-ket-rud-dios','bejgli-ket-rud-makos'];
+    for(const old of previous.filter(r=>!withdrawn.includes(r.id))){const current=latest.find(r=>r.id===old.id);expect(current).toBeDefined();expect(current!.groups.length).toBeGreaterThan(0);expect(current!.tags).not.toContain('átírásra vár');}
   });
 });
